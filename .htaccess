@@ -39,6 +39,9 @@ RewriteRule ^taches-invisibles\.html$ https://think-up.fr/methode.html [L,R=301]
 RewriteRule ^diagnostic-roi-ia\.html$ https://think-up.fr/offres.html [L,R=301]
 RewriteRule ^gains-rapides-ia\.html$ https://think-up.fr/offres.html [L,R=301]
 RewriteRule ^cadrage-adoption-ia\.html$ https://think-up.fr/offres.html [L,R=301]
+# Pages secteurs d'avant la refonte d'août 2026, restées sur le serveur hors dépôt (constat GSC 03/12/2026)
+RewriteRule ^secteur-spiritueux\.html$ https://think-up.fr/offres.html [L,R=301]
+RewriteRule ^secteur-immobilier\.html$ https://think-up.fr/offres.html [L,R=301]
 
 
 # 2e. Slugs descriptifs des articles (refonte SEO aout 2026)
