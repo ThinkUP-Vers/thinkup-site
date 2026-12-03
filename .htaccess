@@ -177,6 +177,21 @@ RewriteRule (^|/)\.git(/|$) - [F,L]
 # d articles y attendent leur date et la publication se fait depuis le depot
 # via GitHub Actions, jamais par un appel HTTP au serveur.
 RewriteRule ^editorial/ - [F,L]
+# Les anciens dossiers editorial-content/ et scheduled-blog/ sont restes sur le
+# serveur apres le 05/11 (le transfert FTP ne supprime rien) et servaient 24 copies
+# indexables (constat 03/12/2026, inventaire hPanel). Chaque copie part vers la page
+# de meme sujet : leur numerotation ne suit PAS celle des regles article-N ci-dessus.
+RewriteRule ^(editorial-content|scheduled-blog)/article-(4|6)\.html$ https://think-up.fr/chatgpt-nest-pas-une-strategie-ia.html [L,R=301]
+RewriteRule ^(editorial-content|scheduled-blog)/article-(5|7)\.html$ https://think-up.fr/premier-cas-usage-ia.html [L,R=301]
+RewriteRule ^(editorial-content|scheduled-blog)/article-8\.html$ https://think-up.fr/validation-humaine-ia.html [L,R=301]
+RewriteRule ^(editorial-content|scheduled-blog)/article-9\.html$ https://think-up.fr/liberer-cinq-heures-par-semaine-ia.html [L,R=301]
+RewriteRule ^(editorial-content|scheduled-blog)/article-10\.html$ https://think-up.fr/preparer-ses-donnees-ia.html [L,R=301]
+RewriteRule ^(editorial-content|scheduled-blog)/article-11\.html$ https://think-up.fr/ai-act-rgpd-checklist-pme.html [L,R=301]
+RewriteRule ^(editorial-content|scheduled-blog)/article-12\.html$ https://think-up.fr/tableau-de-bord-roi-ia-90-jours.html [L,R=301]
+RewriteRule ^(editorial-content|scheduled-blog)/article-13\.html$ https://think-up.fr/quels-processus-automatiser.html [L,R=301]
+RewriteRule ^(editorial-content|scheduled-blog)/article-14\.html$ https://think-up.fr/ia-transforme-les-metiers-plan-manager.html [L,R=301]
+RewriteRule ^(editorial-content|scheduled-blog)/article-15\.html$ https://think-up.fr/budget-ia-2027.html [L,R=301]
+RewriteRule ^(editorial-content|scheduled-blog)/ - [F,L]
 <Files "publish-blog.php">
   Require all denied
 </Files>
