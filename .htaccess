@@ -192,6 +192,9 @@ RewriteRule ^(editorial-content|scheduled-blog)/article-13\.html$ https://think-
 RewriteRule ^(editorial-content|scheduled-blog)/article-14\.html$ https://think-up.fr/ia-transforme-les-metiers-plan-manager.html [L,R=301]
 RewriteRule ^(editorial-content|scheduled-blog)/article-15\.html$ https://think-up.fr/budget-ia-2027.html [L,R=301]
 RewriteRule ^(editorial-content|scheduled-blog)/ - [F,L]
+# Deux copies de l'appli Meteo Pilote deposees a la main, sans lien depuis le site :
+# fermees le 03/12/2026 (doublon, INSTALLATION.md lisible). Retirer cette ligne pour rouvrir.
+RewriteRule ^(meteofusion|Meteopilote-deply)(/|$) - [F,L]
 <Files "publish-blog.php">
   Require all denied
 </Files>
