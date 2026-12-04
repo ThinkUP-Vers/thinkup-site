@@ -42,7 +42,7 @@
 .dlgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:1.4rem;margin:2rem 0}
 .dlcard{background:var(--surface);border:1px solid var(--border);border-radius:var(--rl);padding:1.7rem;display:flex;flex-direction:column;box-shadow:var(--sh);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
 .dlcard:hover{transform:translateY(-4px);box-shadow:var(--sh-l)}
-.dlcard .tag{font-family:var(--ff-m);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin-bottom:.7rem}
+.dlcard .tag,.appli-bloc .tag{font-family:var(--ff-m);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin-bottom:.7rem}
 .dlcard h2,.dlcard h3{font-family:var(--ff-d);font-size:1.4rem;font-weight:400;color:var(--text);margin:0 0 .6rem}
 .dlcard p{font-size:.93rem;color:var(--text-dim);line-height:1.65;margin-bottom:1rem;flex:1;max-width:none}
 .dlcard ul{list-style:none;margin:0 0 1.2rem;padding:0}
@@ -75,6 +75,13 @@
   .buy-btn[disabled], .btn-p[disabled] { opacity: 1; background: var(--paper-2);
     color: var(--ink-2); border: 1px solid var(--rule); box-shadow: none;
     cursor: not-allowed }
+.appli-bloc{display:flex;gap:2rem;align-items:center;margin:3rem 0;padding:2rem;border:1.5px solid var(--border);border-radius:var(--rl,16px);background:var(--surface)}
+.appli-texte{flex:1}
+.appli-texte h2{margin:.6rem 0 .8rem}
+.appli-qr{margin:0;text-align:center;flex:0 0 auto}
+.appli-qr img{display:block;width:160px;height:160px;border-radius:8px;background:#fff}
+.appli-qr figcaption{font-size:.78rem;color:var(--text-mu);margin-top:.5rem}
+@media(max-width:700px){.appli-bloc{flex-direction:column;align-items:flex-start}.appli-qr{display:none}}
 </style>
 <script src="consent.js?v=4" defer></script>
 <script src="nav.js?v=1" defer></script>
@@ -137,6 +144,17 @@
 <a href="rgpd.html" class="btn-g">Diagnostic RGPD : construire votre registre article 30 →</a>
 </div>
 
+<div class="appli-bloc">
+<div class="appli-texte">
+<span class="tag">Gratuit · sans inscription</span>
+<h2>Think'UP dans votre poche&nbsp;: l'application</h2>
+<p>Les trois diagnostics, le simulateur de retour sur investissement, les offres et les articles, réunis dans une application qui s'installe sur votre téléphone ou votre ordinateur et fonctionne même sans réseau. Aucune mesure d'audience, vos réponses restent sur votre appareil.</p>
+<a href="appli/" class="btn-p">Ouvrir l'application</a>
+<p class="dlmeta">Pour l'installer : sur Android ou ordinateur, menu du navigateur puis « Installer » ; sur iPhone, dans Safari, bouton Partager puis « Sur l'écran d'accueil ».</p>
+</div>
+<figure class="appli-qr"><img src="qr-appli.png" alt="QR code vers l'application Think'UP (think-up.fr/appli)" width="160" height="160" loading="lazy"><figcaption>À scanner avec votre téléphone</figcaption></figure>
+</div>
+
 <div class="aia-cta">
 <h2>Une question précise sur votre situation ?</h2>
 <p>Trente minutes, un diagnostic honnête, et je vous dis aussi quand l'IA ne change rien chez vous. C'est arrivé plus d'une fois.</p>
@@ -158,6 +176,7 @@
       <a href="resultats.html">Résultats</a>
       <a href="ressources.html">Ressources</a>
       <a href="blog.html">Blog</a>
+      <a href="appli/">L'application</a>
     </div>
     <div class="foot-col">
       <span class="eyebrow">En savoir plus</span>
