@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Think'UP — Conseil IA pour dirigeants",
+  "short_name": "Think'UP",
+  "description": "Indice Iceberg, diagnostics IA Act et RGPD, simulateur de retour, offres et ressources Think'UP. Installable, utilisable hors ligne.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#faf7f3",
+  "theme_color": "#faf7f3",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "img/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icone-masquable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Calculer mon Indice Iceberg", "short_name": "Indice Iceberg", "url": "./#/outils/iceberg" },
+    { "name": "Simuler le retour d'un chantier IA", "short_name": "Simulateur de retour", "url": "./#/outils/roi" },
+    { "name": "Me parler 30 minutes", "short_name": "Me parler 30 min", "url": "./#/contact" }
+  ]
+}

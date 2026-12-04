@@ -1,0 +1,17 @@
+{
+ "scripts": [
+  "js/pages.js?v=e44226be32"
+ ],
+ "fichiers": [
+  "img/icone-180.png",
+  "img/icone-192.png",
+  "img/icone-32.png",
+  "img/icone-512.png",
+  "img/icone-masquable-512.png",
+  "img/patrick-portrait-sm.webp",
+  "img/patrick-portrait.webp",
+  "img/site/photo-patrick.jpg",
+  "documents/ThinkUP_6_usages_IA_par_metier.pdf",
+  "documents/ThinkUP_Checklist_AI_Act.pdf"
+ ]
+}

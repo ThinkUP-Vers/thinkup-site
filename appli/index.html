@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Think'UP</title>
+<meta name="description" content="Think'UP en application : Indice Iceberg, diagnostics IA Act et RGPD, simulateur de retour, offres et ressources. Installable, utilisable hors ligne.">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#faf7f3">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icone-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icone-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/icone-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<!-- Le portrait de l'accueil est le plus grand élément du premier écran : on le demande tout de suite. -->
+<link rel="preload" as="image" href="img/patrick-portrait.webp" type="image/webp">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Think'UP">
+<link rel="stylesheet" href="css/app.css?v=ce1dfe31cf">
+<script>
+/* Thème choisi lors de la visite précédente : appliqué avant le premier affichage, pour éviter un flash. */
+try {
+  var t = localStorage.getItem('tu_theme');
+  if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  else if (t === 'auto') document.documentElement.removeAttribute('data-theme');
+} catch (e) {}
+</script>
+</head>
+<body>
+  <button class="evitement" type="button" onclick="var c=document.getElementById('contenu');c.setAttribute('tabindex','0');c.focus();c.addEventListener('blur',function(){c.removeAttribute('tabindex')},{once:true})">Aller au contenu</button>
+
+  <!-- Icônes : dessinées une seule fois ici, affichées partout par leur nom (la coque et les écrans
+       de l'appli y font appel). Elles font partie du HTML d'entrée : les barres s'affichent
+       complètes, sans attendre les scripts. -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <!-- ICÔNES:DÉBUT -->
+    <symbol id="i-accueil" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></symbol>
+    <symbol id="i-outils" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z"/></symbol>
+    <symbol id="i-offres" viewBox="0 0 24 24"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></symbol>
+    <symbol id="i-ressources" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+    <symbol id="i-contact" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-retour" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></symbol>
+    <symbol id="i-suite" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></symbol>
+    <symbol id="i-bas" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-croix" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-coche" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.1"/><circle cx="12" cy="12" r="1.1"/><circle cx="12" cy="19" r="1.1"/></symbol>
+    <symbol id="i-telephone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-courriel" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-agenda" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-telecharger" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+    <symbol id="i-partager" viewBox="0 0 24 24"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></symbol>
+    <symbol id="i-soleil" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-lune" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-ecran" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></symbol>
+    <symbol id="i-imprimer" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol>
+    <symbol id="i-externe" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
+    <symbol id="i-recherche" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-document" viewBox="0 0 24 24"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></symbol>
+    <symbol id="i-equilibre" viewBox="0 0 24 24"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></symbol>
+    <symbol id="i-donnees" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol>
+    <symbol id="i-iceberg" viewBox="0 0 24 24"><path d="m12 3 5.5 9h-11z"/><path d="M2 16.5c2.5 0 2.5 1.5 5 1.5s2.5-1.5 5-1.5 2.5 1.5 5 1.5 2.5-1.5 5-1.5"/><path d="M3 20.5c2.2 0 2.2 1 4.5 1s2.3-1 4.5-1 2.3 1 4.5 1 2.3-1 4.5-1"/></symbol>
+    <symbol id="i-calcul" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/></symbol>
+    <symbol id="i-resultat" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+    <symbol id="i-poubelle" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+    <symbol id="i-refaire" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+    <symbol id="i-lieu" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
+    <symbol id="i-etincelle" viewBox="0 0 24 24"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></symbol>
+    <symbol id="i-attention" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4M12 17h.01"/></symbol>
+    <symbol id="i-horloge" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+    <symbol id="i-tableau" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></symbol>
+    <symbol id="i-cible" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <!-- ICÔNES:FIN -->
+  </svg>
+
+  <!-- La coque est en dur : barre supérieure, zone d'écran, onglets. L'appli n'y touche plus que
+       pour marquer l'onglet actif et poser les pastilles. -->
+  <div class="coque">
+    <nav id="rail" class="onglets" aria-label="Sections de l'application">
+      <div class="onglets-marque" aria-hidden="true">Think'<span>UP</span></div>
+      <a class="onglet" href="#/" data-onglet="#/"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-accueil"/></svg><span>Accueil</span></a>
+      <a class="onglet" href="#/outils" data-onglet="#/outils"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-outils"/></svg><span>Outils</span></a>
+      <a class="onglet" href="#/offres" data-onglet="#/offres"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-offres"/></svg><span>Offres</span></a>
+      <a class="onglet" href="#/ressources" data-onglet="#/ressources"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-ressources"/></svg><span>Ressources</span></a>
+      <a class="onglet" href="#/contact" data-onglet="#/contact"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-contact"/></svg><span>Contact</span></a>
+    </nav>
+    <div>
+      <header id="barre" class="barre">
+        <button id="retour" class="barre-bouton" type="button" aria-label="Retour" hidden><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-retour"/></svg></button>
+        <a id="marque" class="barre-marque" href="#/" aria-label="Think'UP — accueil">Think'<span>UP</span></a>
+        <span id="barre-titre" class="barre-titre" hidden></span>
+        <span class="barre-espacement"></span>
+        <button id="barre-action" class="barre-bouton" type="button" hidden></button>
+        <button id="menu-bouton" class="barre-bouton" type="button" aria-label="Options de l'application" aria-haspopup="menu" aria-expanded="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg></button>
+        <div class="barre-progression" aria-hidden="true"></div>
+      </header>
+      <main id="contenu" class="contenu" tabindex="-1">
+        <!-- L'écran d'entrée de l'accueil, écrit ici par outils/synchroniser.mjs (même source que
+             l'écran affiché par l'appli : la page d'accueil du site). Présent dès l'arrivée de la
+             feuille de style, il ne fait pas attendre les scripts. L'appli le reprend à l'identique
+             au premier affichage, puis ajoute la suite. Ne rien écrire entre les deux repères. -->
+        <!-- ACCUEIL:DÉBUT -->
+        <section class="heros"><div><p class="sourcilla">Patrick Langlais · Versailles</p><h1 class="titre">Un outil d'IA qui tourne chez vous en 30 jours.<br><span class="quiet">Et une équipe qui sait s'en servir.</span></h1><p class="texte-accroche">Pour les dirigeants de TPE, de PME et d'ETI, quel que soit le secteur.</p><p class="lede">Vous avez essayé ChatGPT de votre côté, sans rien en tirer de durable. Ou bien une personne clé croule sous les tâches manuelles. On choisit ensemble une tâche réelle, je construis l'outil qui la prend en charge — seul ou avec une équipe de freelances que je pilote, selon le cas — et je forme ceux qui vont s'en servir.</p><p class="texte-accroche">Vous ne repartez pas avec un rapport. Vous repartez avec un outil qui fonctionne.</p><p class="lede">35 ans en finance de marché m'ont appris une règle : on n'engage pas un euro sans savoir ce qu'il rapporte. Si l'IA ne vaut pas la dépense chez vous, je vous le dis.</p></div><figure><img src="img/patrick-portrait.webp" alt="Portrait de Patrick Langlais, fondateur de Think'UP" width="220" height="275" fetchpriority="high"><figcaption>Patrick Langlais, fondateur de Think'UP.</figcaption></figure></section>
+        <!-- ACCUEIL:FIN -->
+        <!-- Visible seulement si les scripts mettent du temps à arriver (connexion lente). -->
+        <div class="attente" role="status" aria-live="polite"><span class="serif">Chargement de la suite…</span></div>
+        <noscript>
+          <style>.attente{display:none}</style>
+          <div class="carte">
+            <h2 class="titre-moyen">JavaScript est désactivé</h2>
+            <p class="texte">L'application Think'UP a besoin de JavaScript pour afficher son contenu et calculer ses diagnostics. Activez-le dans les réglages de votre navigateur, puis rechargez la page.</p>
+            <p class="texte">En attendant, le site complet reste accessible sur <a href="https://think-up.fr/">think-up.fr</a>.</p>
+          </div>
+        </noscript>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="impression" class="impression" aria-hidden="true"></div>
+
+  <!-- Les deux premiers fichiers sont générés par outils/synchroniser.mjs ; leur version est datée par lui.
+       (js/pages.js, le reste du site, est demandé par l'appli après le premier affichage.) -->
+  <script defer src="js/donnees.js?v=5dee90a363"></script>
+  <script defer src="js/contenu.js?v=c1d3597076"></script>
+  <script defer src="js/noyau.js?v=596287bf40"></script>
+  <script defer src="js/moteurs.js?v=20f085739d"></script>
+  <script defer src="js/lecteur.js?v=592dbc4e61"></script>
+  <script defer src="js/vues-outils.js?v=265fce6049"></script>
+  <script defer src="js/vues.js?v=d6a04193a6"></script>
+  <script defer src="js/app.js?v=10e69709e8"></script>
+</body>
+</html>

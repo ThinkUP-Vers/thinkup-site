@@ -30,3 +30,10 @@ prospection/
 !/CLAUDE.md
 !/DEPLOIEMENT-BOUTIQUE.md
 !/MENTIONS-TIERCES-GEO.md
+
+# Appli Think'UP : copie du site relue par outils/synchroniser.mjs, paquet et captures de test
+/site-src/
+/thinkup-appli-deploy.zip
+/tests/captures/
+/tests/journal-mise-a-jour.log
+/outils/guide/node_modules/
