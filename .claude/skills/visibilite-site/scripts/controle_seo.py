@@ -83,6 +83,11 @@ def main():
             if u.netloc and u.netloc not in ("think-up.fr", "www.think-up.fr"):
                 continue
             cible = u.path.lstrip("/") or "index.html"
+            # Un dossier (« appli/ ») est servi par son index.html : ce n'est pas une page du site.
+            if cible.endswith("/"):
+                if racine_pub and not (r / cible / "index.html").exists():
+                    pb.append(("haute", nom, f"lien interne cassé : {h}"))
+                continue
             if cible.endswith(".html") or "." not in cible:
                 cible = cible if cible.endswith(".html") else cible + ".html"
                 if racine_pub and cible != nom:
