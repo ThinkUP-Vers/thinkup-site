@@ -1,0 +1,8 @@
+{
+  "name": "thinkup-guide",
+  "private": true,
+  "description": "Dépendances du générateur du guide Word de l'application Think'UP (outils/guide/generer-guide.js).",
+  "dependencies": {
+    "docx": "9.7.1"
+  }
+}

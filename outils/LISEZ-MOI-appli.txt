@@ -1,0 +1,79 @@
+Think'UP — archive des sources de l'application
+================================================
+
+Établie le 4 décembre 2026 à la demande de Patrick Langlais.
+À lire avec le document « ThinkUP-Appli-Code-source.docx », qui reproduit le texte intégral des
+fichiers texte, décrit le rôle de chacun et explique le programme.
+
+Version de l'application : 10e69709e8
+  Adresse de js/app.js dans le paquet de mise en ligne, et nom du stockage hors ligne de chaque
+  appareil où l'application est installée. Se recalcule à partir de appli/js/app.js et appli/sw.js.
+
+CONTENU
+  appli/   l'application, complète (25 fichiers) : ce que met en ligne thinkup-appli-deploy.zip,
+           dans le dossier appli/ de l'hébergement
+  outils/  le programme d'exploitation (13 fichiers) : mise à jour, synchronisation, contrôle,
+           empaquetage, serveur local, icônes, documents Word
+  tests/   les cinq scripts de vérification et le compte rendu de la vérification du
+           3 décembre 2026 (tests/journal-mise-a-jour.log : 1 065 + 292 contrôles)
+
+Ne sont pas dans l'archive :
+  - les pages du site think-up.fr : elles sont relues en ligne à chaque mise à jour ;
+  - la bibliothèque docx (outils/guide/node_modules) : elle se réinstalle par une commande.
+
+RELANCER LE PROGRAMME (chapitre 6 du document Word)
+  1. Installer Node.js (version utilisée : 24.22.3) et Python (3.14.10).
+  2. Décompresser l'archive, ouvrir un terminal dans le dossier obtenu.
+  3. python -m pip install playwright pillow
+     puis  python -m playwright install chromium webkit
+     (versions utilisées : playwright 1.61.0, pillow 12.3.0)
+  4. Pour les documents Word seulement : npm --prefix outils/guide install
+  5. python -I -X utf8 outils/mettre-a-jour.py
+     Relit le site, régénère le contenu, passe les 1 357 contrôles, fabrique le paquet
+     thinkup-appli-deploy.zip. Rien n'est mis en ligne : la mise en ligne est décrite dans
+     ThinkUP-Appli-Guide.docx.
+  6. Pour refaire le document Word (après l'étape 4) : node outils/guide/generer-code-source.js
+     puis, dans Word, clic droit sur le sommaire et « Mettre à jour les champs ».
+
+VÉRIFIER L'ARCHIVE
+  Chaque fichier texte reproduit dans le document Word porte les dix premiers signes de son
+  empreinte SHA-256 (signature numérique : deux fichiers identiques ont toujours la même).
+  Liste, dans l'ordre des chapitres 3 à 5 :
+
+    94a8988c38  appli/index.html
+    80d0cde679  appli/sw.js
+    5a1cebcc23  appli/manifest.webmanifest
+    c7afa7398f  appli/.htaccess
+    f7ce1336a4  appli/css/app.css
+    d172a782ba  appli/js/app.js
+    4338f00f72  appli/js/noyau.js
+    31bbfbec85  appli/js/moteurs.js
+    229ed50bbe  appli/js/lecteur.js
+    e554488a0e  appli/js/vues.js
+    f6de5e4050  appli/js/vues-outils.js
+    72370c3919  appli/fichiers.json
+    823e47bd42  outils/mettre-a-jour.py
+    fea4d61ac3  outils/synchroniser.mjs
+    4d66ca0a2d  outils/controle-generation.mjs
+    3856d2ba76  outils/empaqueter.py
+    31ba10c1d4  outils/serveur-local.py
+    5e0b45b777  outils/generer-icones.py
+    136a0d29e1  outils/apercu-pages.mjs
+    6c967fc2fc  outils/guide/briques.js
+    eb0a21a2fe  outils/guide/generer-guide.js
+    8eeca13e50  outils/guide/generer-presentation.js
+    e1573ab020  outils/guide/generer-code-source.js
+    7cac176f8b  outils/guide/package.json
+    2ab6609554  outils/guide/package-lock.json
+    35d92fafc5  tests/e2e.py
+    1c4fbf9d7f  tests/navigateurs.py
+    e186f5a33c  tests/parite-outils.mjs
+    870c0a7fa0  tests/lighthouse.mjs
+    8515816069  tests/lcp.mjs
+
+  Empreinte générale : f8704020ef8bf10e
+    SHA-256 des lignes ci-dessus, réduite à ses seize premiers signes. Elle figure au chapitre 7
+    du document Word : si elle coïncide, l'archive contient exactement les fichiers reproduits.
+
+  Tout vérifier d'un coup, depuis le dossier de l'archive décompressée :
+    python -I -c "import hashlib,re;t=open('LISEZ-MOI.txt',encoding='utf-8').read();l=re.findall(r'^    ([0-9a-f]{10})  (\S+)$',t,re.M);m=[(hashlib.sha256(open(p,'rb').read()).hexdigest()[:10],p) for e,p in l];print('Archive conforme :',len(l),'fichiers - empreinte generale',hashlib.sha256(''.join(e+'  '+p+'\n' for e,p in m).encode()).hexdigest()[:16]) if m==l else print('ECARTS :',[q for (e,p),(f,q) in zip(m,l) if e!=f])"

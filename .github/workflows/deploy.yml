@@ -144,6 +144,8 @@ jobs:
             DEPLOIEMENT-BOUTIQUE.md
             MENTIONS-TIERCES-GEO.md
             editorial/**
+            outils/**
+            tests/**
 
       - name: Pause avant la tentative 2
         if: steps.ftp1.outcome == 'failure'
@@ -174,6 +176,8 @@ jobs:
             DEPLOIEMENT-BOUTIQUE.md
             MENTIONS-TIERCES-GEO.md
             editorial/**
+            outils/**
+            tests/**
 
       - name: Pause avant la tentative 3
         if: steps.ftp1.outcome == 'failure' && steps.ftp2.outcome == 'failure'
@@ -205,6 +209,8 @@ jobs:
             DEPLOIEMENT-BOUTIQUE.md
             MENTIONS-TIERCES-GEO.md
             editorial/**
+            outils/**
+            tests/**
 
       # Les tentatives 1 et 2 portent continue-on-error : dans l'onglet Actions
       # comme dans l'API, un échec y remonte en « success ». Constaté le

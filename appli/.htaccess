@@ -1,0 +1,21 @@
+# Think'UP — appli. Réglages du dossier (hébergement Apache / LiteSpeed, type Hostinger).
+# Donne au manifeste son type officiel ; sans cela, certains hébergeurs le servent en texte brut.
+AddType application/manifest+json .webmanifest
+AddType image/webp .webp
+
+# La page d'entrée (index.html) change à chaque mise à jour de l'application. Le réseau de diffusion
+# de l'hébergeur garde sinon une vieille copie plusieurs jours : on lui demande, comme au navigateur,
+# de la revérifier à chaque demande. (Les applications déjà installées s'en passent : leur service
+# worker la redemande lui-même à la source.)
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+
+# Le site interdit, depuis sa racine, l'accès à tous les fichiers .json. L'appli a besoin de
+# fichiers.json (inventaire des images et documents à ranger pour le hors ligne) : on l'ouvre,
+# lui seul.
+<Files "fichiers.json">
+ Require all granted
+</Files>
