@@ -211,6 +211,19 @@
       "summary": "Cinq arbitrages qu'un comité de direction ne peut confier ni au prestataire ni à la DSI.",
       "metaDescription": "Cinq arbitrages qu'un comité de direction ne peut pas laisser au fournisseur : périmètre, validation, taux d'erreur acceptable, budget de contrôle et usage du temps gagné.",
       "sourceLinkedIn": "https://www.linkedin.com/feed/update/urn:li:activity:7534523969975005184/"
+    },
+    {
+      "slug": "formation-ia-par-role-pme",
+      "image": "blog-images/article-17.jpg",
+      "scheduled": true,
+      "publishDate": "2026-12-22",
+      "category": "Formation",
+      "icon": "🎓",
+      "readTime": "7 min",
+      "title": "Former 140 000 salariés à l'IA : ce qu'une PME peut en retenir",
+      "summary": "Schneider Electric n'a pas formé tout le monde de la même façon. Deux parcours suffisent dans une PME, à condition de ne pas les confondre.",
+      "metaDescription": "Schneider Electric n'a pas formé tout le monde de la même façon. Comment transposer ses quatre parcours dans une PME de 50 à 500 personnes.",
+      "sourceLinkedIn": "https://www.linkedin.com/feed/update/urn:li:activity:7533799159670218752/"
     }
   ]
 }
