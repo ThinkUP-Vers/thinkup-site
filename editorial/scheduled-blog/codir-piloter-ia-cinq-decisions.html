@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" sizes="32x32" href="Favikon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="Favikon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="Favikon-192.png">
+<meta name="theme-color" content="#38665F">
+<title>Votre CODIR sait-il piloter l'IA ? Les 5 décisions qu'il ne peut pas déléguer | Think'UP</title>
+<meta name="description" content="Cinq arbitrages qu&#039;un comité de direction ne peut pas laisser au fournisseur : périmètre, validation, taux d&#039;erreur acceptable, budget de contrôle et usage du temps gagné.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://think-up.fr/codir-piloter-ia-cinq-decisions.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Think'UP">
+<meta property="og:title" content="Votre CODIR sait-il piloter l'IA ? Les 5 décisions qu'il ne peut pas déléguer | Think'UP">
+<meta property="og:description" content="Cinq arbitrages qu&#039;un comité de direction ne peut pas laisser au fournisseur : périmètre, validation, taux d&#039;erreur acceptable, budget de contrôle et usage du temps gagné.">
+<meta property="og:url" content="https://think-up.fr/codir-piloter-ia-cinq-decisions.html">
+<meta property="og:image" content="https://think-up.fr/og-thinkup.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Votre CODIR sait-il piloter l'IA ? Les 5 décisions qu'il ne peut pas déléguer | Think'UP">
+<meta name="twitter:description" content="Cinq arbitrages qu&#039;un comité de direction ne peut pas laisser au fournisseur : périmètre, validation, taux d&#039;erreur acceptable, budget de contrôle et usage du temps gagné.">
+<meta name="twitter:image" content="https://think-up.fr/og-thinkup.jpg">
+<link rel="stylesheet" href="style-v2.css?v=4">
+<link rel="stylesheet" href="motion.css?v=1">
+<style>.article-body table{width:100%;border-collapse:collapse;margin:1.25rem 0 1.75rem;font-size:.88rem}.article-body th,.article-body td{padding:.75rem;border:1px solid var(--border-l);text-align:left;vertical-align:top}.article-body th{color:var(--text);background:var(--surface)}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Votre CODIR sait-il piloter l'IA ? Les 5 décisions qu'il ne peut pas déléguer","description":"Cinq arbitrages qu'un comité de direction ne peut pas laisser au fournisseur : périmètre, validation, taux d'erreur acceptable, budget de contrôle et usage du temps gagné.","image":"https://think-up.fr/og-thinkup.jpg","author":{"@id":"https://think-up.fr/#patrick"},"publisher":{"@id":"https://think-up.fr/#organization"},"datePublished":"2026-12-08","dateModified":"2026-12-08","mainEntityOfPage":"https://think-up.fr/codir-piloter-ia-cinq-decisions.html","inLanguage":"fr-FR","articleSection":"Gouvernance"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://think-up.fr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://think-up.fr/blog.html"},{"@type":"ListItem","position":3,"name":"Votre CODIR sait-il piloter l'IA ? Les 5 décisions qu'il ne peut pas déléguer","item":"https://think-up.fr/codir-piloter-ia-cinq-decisions.html"}]}</script>
+<script src="consent.js?v=4" defer></script>
+<script src="nav.js?v=1" defer></script>
+<script src="motion.js?v=1" defer></script>
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs context">
+<style>
+  .wrap { max-width: 1080px; margin: 0 auto; padding-inline: clamp(18px,5vw,60px) }
+  .navlinks .cta a { color: var(--paper); background: var(--accent); padding: 9px 17px; border-radius: 999px; font-size: 0.88rem; box-shadow: none }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 24px; border-radius: 999px; font-size: 0.96rem; text-decoration: none; border: 1px solid transparent; cursor: pointer; transition: background 0.16s ease,border-color 0.16s ease,color 0.16s ease; font-family: Seravek,"Gill Sans Nova",Optima,"Segoe UI",system-ui,sans-serif }
+  .art-head { padding-block: clamp(30px,4.5vw,52px) clamp(28px,4vw,44px) }
+  .backlink { display: inline-flex; align-items: center; gap: 8px; font-size: 0.87rem; color: var(--ink-soft); text-decoration: none; margin-bottom: 26px }
+  .backlink:hover { color: var(--accent) }
+  .art-head h1 { font-size: clamp(2rem,4.4vw,3.2rem); line-height: 1.12; margin: 12px 0 20px; max-width: 19ch }
+  .standfirst { font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif; font-size: clamp(1.1rem,1.9vw,1.3rem); line-height: 1.5; color: var(--ink-2); margin: 0; max-width: 58ch }
+  .byline { display: flex; align-items: center; gap: 13px; margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--rule) }
+  .byline img { flex: none; width: 44px; height: 44px; border-radius: 50%; object-fit: cover; object-position: center 20% }
+  .byline .who { font-size: 0.9rem }
+  .byline .who b { font-weight: 600 }
+  .byline .who span { display: block; color: var(--ink-soft); font-size: 0.82rem }
+  .toc { background: var(--paper-2); border: 1px solid var(--rule-2); border-radius: 4px; padding: 24px 26px; margin-bottom: clamp(36px,5vw,56px); max-width: 72ch }
+  .toc h2 { margin: 0 0 14px; font-size: 0.75rem; letter-spacing: 0.13em; text-transform: uppercase; font-weight: 600; color: var(--accent); font-family: Seravek,"Gill Sans Nova",Optima,"Segoe UI",system-ui,sans-serif }
+  .toc ol { margin: 0; padding: 0; list-style: none; counter-reset: toc; display: grid; gap: 9px }
+  .toc li { counter-increment: toc; display: grid; grid-template-columns: 1.7em 1fr; gap: 6px }
+  .toc li::before { content: counter(toc,decimal-leading-zero); color: var(--ink-soft); font-size: 0.8rem; font-variant-numeric: tabular-nums; padding-top: 0.15em }
+  .toc a { color: var(--ink-2); text-decoration: none; font-size: 0.95rem }
+  .toc a:hover { color: var(--accent); text-decoration: underline }
+  .toc li.sum::before { content: "\2014" }
+  .prose { font-family: "Palatino Linotype",Palatino,"Book Antiqua","URW Palladio L","Iowan Old Style",Georgia,serif; font-size: 1.16rem; line-height: 1.72; color: var(--ink); max-width: 68ch }
+  .prose p { margin: 0 0 1.35em }
+  .prose .lead { font-size: 1.06em; color: var(--ink-2) }
+  .prose strong { font-weight: 700 }
+  .prose em { font-style: italic }
+  .art-body { padding-bottom: clamp(40px,6vw,64px) }
+  .fix { margin: 1.6em 0 0; padding: 20px 24px; background: var(--accent-pale); border-radius: 4px; max-width: 68ch; font-family: Seravek,"Gill Sans Nova",Optima,"Segoe UI",system-ui,sans-serif; font-size: 0.97rem; line-height: 1.62; color: var(--ink-2) }
+  .fix b { display: block; font-size: 0.72rem; letter-spacing: 0.13em; text-transform: uppercase; font-weight: 600; color: var(--accent); margin-bottom: 7px }
+  .summary { margin-top: clamp(46px,6vw,70px); background: var(--deep); color: var(--on-deep); border-radius: 4px; padding: clamp(30px,4vw,44px) }
+  .summary h2 { font-size: clamp(1.35rem,2.4vw,1.75rem); margin: 0 0 22px; max-width: 26ch; font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif; font-weight: 400 }
+  .summary ol { margin: 0 0 24px; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 12px; font-family: Seravek,"Gill Sans Nova",Optima,"Segoe UI",system-ui,sans-serif; font-size: 0.97rem }
+  .summary li { counter-increment: s; display: grid; grid-template-columns: 1.9em 1fr; gap: 8px; color: var(--on-deep-soft) }
+  .summary li::before { content: counter(s,decimal-leading-zero); color: var(--accent-on-deep); font-variant-numeric: tabular-nums; font-size: 0.85rem; padding-top: 0.12em }
+  .summary p { margin: 0; color: var(--on-deep-soft); font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif; font-size: 1.05rem; max-width: 62ch }
+  .summary p strong { color: var(--on-deep); font-weight: 400; font-style: italic }
+  .art-cta { border-top: 1px solid var(--rule); padding-block: clamp(40px,5.5vw,60px) }
+  .art-cta p { font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif; font-size: 1.18rem; line-height: 1.55; margin: 10px 0 22px; max-width: 56ch; color: var(--ink) }
+  .related { border-top: 1px solid var(--rule-2); padding-block: clamp(40px,5.5vw,60px) }
+  .rel-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(230px,1fr)); gap: 0; margin-top: 22px; border-top: 1px solid var(--rule) }
+  .rel-grid a { display: block; padding: 22px 24px 22px 0; text-decoration: none; border-right: 1px solid var(--rule-2) }
+  .rel-grid a:last-child { border-right: none }
+  .rel-grid .k { font-size: 0.72rem; letter-spacing: 0.11em; text-transform: uppercase; font-weight: 600; color: var(--accent) }
+  .rel-grid .t { display: block; margin-top: 6px; font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif; font-size: 1.1rem; color: var(--ink); line-height: 1.3 }
+  .rel-grid a:hover .t { color: var(--accent) }
+@media (max-width: 620px) {
+  .prose { font-size: 1.05rem; line-height: 1.68 }
+  .fix { padding: 18px 18px }
+}
+@media (min-width: 1180px) {
+}
+@media (max-width: 700px) {
+  .rel-grid a { border-right: none; border-bottom: 1px solid var(--rule-2); padding-right: 0 }
+  .rel-grid a:last-child { border-bottom: none }
+}
+  /* --- corps d'article generique (le gabarit ne stylait que ses sections .err) --- */
+  .prose h2 { font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif; font-weight: 400;
+    font-size: clamp(1.4rem,2.6vw,1.85rem); line-height: 1.22; margin: 2em 0 0.5em; color: var(--ink) }
+  .prose h3 { font-family: inherit; font-size: 1.08rem; font-weight: 600; margin: 1.7em 0 0.4em; color: var(--ink) }
+  .prose h4 { font-size: 0.98rem; font-weight: 600; margin: 1.4em 0 0.3em; color: var(--ink) }
+  .prose ul, .prose ol { margin: 0 0 1.35em; padding-left: 1.15em; color: var(--ink-2) }
+  .prose li { margin-bottom: 0.5em }
+  .prose a:not(.btn) { color: var(--ember-ink); text-decoration: underline; text-underline-offset: 2px }
+  .prose a:not(.btn):hover { color: var(--accent) }
+
+  /* --- calculateur de retour (article 2) --- */
+  .calc-box { background: var(--paper-2); border: 1px solid var(--rule-2); border-radius: 4px;
+    padding: 22px 24px; margin: 2em 0;
+    font-family: Seravek,"Gill Sans Nova",Optima,"Segoe UI",system-ui,sans-serif }
+  .calc-row { display: flex; flex-wrap: wrap; gap: 4px 20px; justify-content: space-between;
+    align-items: baseline; padding: 11px 0; border-bottom: 1px solid var(--rule-2); font-size: 0.94rem }
+  .calc-row:last-child { border-bottom: none }
+  .label-c { color: var(--ink-soft); flex: 1 1 210px }
+  .value-c { color: var(--ink); font-weight: 600; flex: 0 1 auto }
+  .calc-row.result { border-top: 1px solid var(--rule); border-bottom: none; margin-top: 8px; padding-top: 15px }
+  .calc-row.result .label-c { color: var(--ink) }
+  .calc-row.result .value-c { color: var(--accent-2); font-size: 1.1rem }
+
+  /* --- cartes « questions a poser » (article 4) --- */
+  .q-card { background: var(--paper-2); border: 1px solid var(--rule-2); border-radius: 4px;
+    padding: 24px 26px; margin: 1.9em 0 }
+  .q-card-num { display: block; font-size: 0.74rem; letter-spacing: 0.13em; font-weight: 600;
+    color: var(--accent); margin-bottom: 7px }
+  .q-card h3 { margin: 0 0 8px; font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+    font-weight: 400; font-size: 1.22rem; line-height: 1.28 }
+  .q-card > p { margin: 0 0 14px; color: var(--ink-2); font-size: 0.95rem }
+  .red-flag, .green-flag { display: flex; gap: 12px; align-items: flex-start; padding: 13px 16px;
+    border-radius: 3px; margin-top: 11px; font-size: 0.92rem; color: var(--ink-2);
+    font-family: Seravek,"Gill Sans Nova",Optima,"Segoe UI",system-ui,sans-serif }
+  /* teinte ramenee a 8 % : a 13 %, `--ember-ink` sur ce fond tombait a 4,48:1 */
+  .red-flag { background: color-mix(in srgb, var(--ember) 8%, var(--paper)); border-left: 2px solid var(--ember-ink) }
+  .green-flag { background: var(--accent-pale); border-left: 2px solid var(--accent) }
+  .red-flag strong { color: var(--ember-ink) }
+  .green-flag strong { color: var(--accent-2) }
+  /* `--ink-soft` sur `--accent-pale` tombait a 4,08:1 en theme sombre */
+  .flag-ico { flex: none; color: var(--ink-2); line-height: 1.5 }
+
+  /* --- comparatif « ce qui marche / ce qui ne marche pas » (article 5) --- */
+  .terrain-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr));
+    gap: 18px; margin: 2em 0 }
+  .terrain-col { background: var(--paper-2); border: 1px solid var(--rule-2); border-radius: 4px;
+    padding: 22px 24px;
+    font-family: Seravek,"Gill Sans Nova",Optima,"Segoe UI",system-ui,sans-serif }
+  .terrain-col h4 { margin: 0 0 12px; font-size: 0.96rem; font-weight: 600; line-height: 1.35 }
+  .terrain-col ul { margin: 0; padding-left: 1.1em; font-size: 0.92rem; color: var(--ink-2) }
+  .terrain-col li { margin-bottom: 0.55em }
+  .terrain-col.works { border-left: 2px solid var(--accent) }
+  .terrain-col.works h4 { color: var(--accent-2) }
+  .terrain-col.fails { border-left: 2px solid var(--ember-ink) }
+  .terrain-col.fails h4 { color: var(--ember-ink) }
+</style>
+</head>
+<body>
+<header class="site">
+  <nav class="nav wrap">
+    <a class="logo" href="index.html"><picture><source srcset="logo-thinkup-web-dark.png" media="(prefers-color-scheme: dark)"><img src="logo-thinkup-web.png" alt="Think'UP" width="138" height="137" class="logo-img"></picture></a>
+    <ul class="navlinks" id="nav-menu">
+      <li class="nav-more">
+        <ul class="nav-more-list">
+          <li><a href="methode.html">La méthode</a></li>
+          <li><a href="offres.html">Les offres</a></li>
+          <li><a href="resultats.html">Résultats</a></li>
+          <li><a href="ressources.html">Ressources</a></li>
+          <li><a href="blog.html" aria-current="page">Blog</a></li>
+          <li class="cta cta-alt"><a href="diagnostic.html">Faire l'auto-diagnostic</a></li>
+        </ul>
+      </li>
+      <li class="cta"><a href="https://calendly.com/patrick-langlais/me-parler-30-min" target="_blank" rel="noopener">Me parler 30 min</a></li>
+    </ul>
+    <button class="nav-burger" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Ouvrir le menu"><span class="nav-burger-bars" aria-hidden="true"></span></button>
+  </nav>
+</header>
+
+<main>
+  <article>
+    <div class="art-head wrap">
+      <p class="eyebrow">Gouvernance</p>
+      <h1 class="serif">Votre CODIR sait-il piloter l'IA ? Les 5 décisions qu'il ne peut pas déléguer</h1>
+      <p class="standfirst">Schneider Electric forme ses dirigeants séparément de ses équipes. Le motif de ce choix vaut pour une PME de cinquante personnes.</p>
+      <div class="byline">
+        <img src="patrick-portrait-sm.webp" alt="" width="44" height="44">
+        <p class="who"><b>Patrick Langlais</b><span>6 minutes de lecture · Décembre 2026</span></p>
+      </div>
+    </div>
+    </div>
+    <div class="art-body wrap">
+      <nav class="toc" aria-labelledby="toc-t">
+        <h2 id="toc-t">Au sommaire</h2>
+        <ol>
+          <li><a href="#la-reponse-courte-1">La réponse courte</a></li>
+          <li><a href="#ce-que-schneider-a-decide-2">Ce que Schneider Electric a décidé</a></li>
+          <li><a href="#un-dirigeant-na-pas-a-ecrire-de-prompt-3">Un dirigeant n'a pas à écrire de prompt</a></li>
+          <li><a href="#les-cinq-decisions-4">Les cinq décisions non délégables</a></li>
+          <li><a href="#la-sixieme-renoncer-5">La sixième : renoncer</a></li>
+          <li><a href="#le-piege-du-faites-de-lia-6">Le piège du « faites de l'IA »</a></li>
+          <li><a href="#reunir-son-codir-7">Réunir son CODIR sur ses propres décisions</a></li>
+          <li><a href="#questions-frequentes-8">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+      <div class="prose">
+<p class="lead">Un comité de direction qui parle d'IA deux fois par an n'est pas un comité de direction qui pilote l'IA. La différence ne se voit pas dans les intentions : elle se voit dans la liste des décisions que personne d'autre ne peut prendre à sa place.</p>
+
+<h2 id="la-reponse-courte-1" class="serif">La réponse courte</h2>
+<p>Cinq arbitrages ne peuvent pas être délégués au prestataire, à la DSI ni au directeur enthousiaste du projet : le périmètre de l'automatisation, la validation des engagements, le taux d'erreur acceptable, le budget consacré aux contrôles, et l'usage du temps gagné. Un CODIR qui ne les a pas tranchés n'a pas donné de cap. Il a transmis son incertitude.</p>
+
+<h2 id="ce-que-schneider-a-decide-2" class="serif">Ce que Schneider Electric a décidé</h2>
+<p>En 2025, plus de 140 000 collaborateurs du groupe ont suivi une sensibilisation obligatoire à l'intelligence artificielle. Plus de 50 000 ont reçu une formation avancée, et 60 000 utilisent les outils du groupe au quotidien. Ces chiffres figurent dans les réponses de l'entreprise aux questions écrites des actionnaires, pour l'assemblée générale de mai 2026.</p>
+<p>Le chiffre impressionne. Ce n'est pas lui qui est intéressant.</p>
+<p>Ce qui mérite l'attention d'un dirigeant de PME, c'est que Schneider Electric a refusé de former tout le monde de la même façon. Avec Coursera, le groupe a structuré quatre parcours distincts : un socle commun pour l'ensemble des salariés, un parcours dédié aux dirigeants, un apprentissage technique continu pour les experts, et des formations métier pour ceux qui conduisent les projets.</p>
+<p>Une réserve, parce qu'elle est importante : les données publiées ne permettent pas d'attribuer un gain de productivité précis à chacun de ces parcours. L'ampleur d'un déploiement n'est pas une preuve de rentabilité. C'est l'architecture du programme qui est instructive, pas son résultat chiffré, qui n'est pas public.</p>
+<div class="fix"><b>Ce qu'il faut retenir</b>Quatre parcours au lieu d'un seul, parce que les compétences nécessaires dépendent de la responsabilité exercée. Cette logique ne coûte rien à transposer : elle ne demande pas les moyens d'un groupe du CAC 40, seulement de cesser de servir la même initiation à tout le monde.</div>
+
+<h2 id="un-dirigeant-na-pas-a-ecrire-de-prompt-3" class="serif">Un dirigeant n'a pas à écrire de prompt</h2>
+<p>Philippe Rambach, directeur de l'intelligence artificielle du groupe, défend l'idée que les dirigeants doivent montrer l'exemple. La formule est juste, et elle est régulièrement mal comprise.</p>
+<p>Montrer l'exemple ne veut pas dire savoir rédiger cinquante instructions en dix minutes. Un patron n'a pas à devenir développeur, et une direction qui se mesure à sa dextérité sur un outil se trompe d'exercice. Elle doit comprendre l'IA suffisamment pour prendre de bonnes décisions — et surtout pour éviter les mauvaises.</p>
+<p>La nuance a des conséquences concrètes sur ce qu'on achète comme formation. Un catalogue d'outils ne prépare pas un comité de direction. Ce qu'il faut lui apprendre tient en quatre gestes : repérer où se trouve la valeur, comprendre les risques, arbitrer les priorités, et exiger des résultats mesurables.</p>
+
+<h2 id="les-cinq-decisions-4" class="serif">Les cinq décisions non délégables</h2>
+<p>Prenons un cas ordinaire. Une PME veut utiliser l'IA pour accélérer la préparation de ses devis. Le projet est techniquement réalisable. La démonstration est convaincante. Le directeur commercial est enthousiaste.</p>
+<p>Tout est réuni pour lancer, et cinq questions restent sans réponse.</p>
+
+<h3>1. Automatise-t-on tout le processus, ou seulement sa préparation ?</h3>
+<p>Préparer un devis et l'envoyer ne sont pas la même opération. La première fait gagner du temps, la seconde engage l'entreprise. Si personne ne tranche, le périmètre sera fixé par défaut — par ce que l'outil sait faire, pas par ce que l'entreprise accepte de confier.</p>
+
+<h3>2. Qui valide les engagements contractuels ?</h3>
+<p>Un devis est une offre. Elle lie l'entreprise. Nommer la personne qui valide avant l'envoi n'est pas une formalité : c'est la seule chose qui empêche un prix erroné de devenir un engagement opposable. Ce point rejoint une question que nous avons traitée en détail : <a href="validation-humaine-ia.html">où placer le contrôle humain</a>.</p>
+
+<h3>3. Quel taux d'erreur est acceptable ?</h3>
+<p>Aucun processus n'est exact à 100 %, y compris celui d'aujourd'hui. La vraie question n'est donc pas « l'IA se trompe-t-elle ? » mais « à partir de quel niveau d'erreur arrête-t-on ? ». Sans ce seuil fixé à l'avance, chaque incident se discute au cas par cas, et la décision finit par dépendre de l'humeur du moment plutôt que d'une règle.</p>
+
+<h3>4. Quel budget pour l'intégration et les contrôles ?</h3>
+<p>Le coût visible est l'abonnement. Le coût réel comprend la connexion aux données existantes, la reprise du processus, la formation, et le dispositif de vérification. Une enveloppe qui ne finance que la licence produit un outil que personne ne contrôle. C'est l'objet de notre article sur la <a href="budget-ia-2027.html">construction d'un budget IA défendable</a>.</p>
+
+<h3>5. Que fait-on du temps économisé ?</h3>
+<p>C'est la question la plus souvent oubliée, et celle qui décide du retour sur investissement. Deux heures libérées par semaine peuvent devenir des relances commerciales, une réduction d'effectif, ou rien du tout. Les trois réponses sont défendables ; aucune ne se décide en comité technique.</p>
+
+<div class="fix"><b>Le point commun</b>Ces cinq questions ne portent pas sur la technologie. Elles portent sur le périmètre, la responsabilité, le risque accepté, l'argent et l'organisation du travail. C'est exactement la définition d'une décision de direction — et la raison pour laquelle aucun fournisseur ne peut y répondre à votre place.</div>
+
+<h2 id="la-sixieme-renoncer-5" class="serif">La sixième : renoncer</h2>
+<p>Il existe une décision de plus, moins confortable que les cinq précédentes : celle de ne pas lancer le projet.</p>
+<p>Un investissement technologiquement séduisant peut être économiquement injustifié. Cela arrive, et le reconnaître à temps vaut mieux que de le découvrir dix-huit mois plus tard. Un comité de direction qui ne s'autorise jamais à dire non ne pilote pas : il valide.</p>
+
+<h2 id="le-piege-du-faites-de-lia-6" class="serif">Le piège du « faites de l'IA »</h2>
+<p>La transformation ne peut pas reposer uniquement sur l'enthousiasme des collaborateurs ou sur la compétence de la direction informatique. Ni l'un ni l'autre n'a le mandat pour trancher les cinq questions ci-dessus.</p>
+<p>Une direction qui sait ce qu'elle attend de l'IA donne un cap. Une direction qui demande « faites de l'IA » transfère son incertitude à ses équipes — et cette incertitude finit toujours par se payer, en temps, en argent ou en confiance. Les équipes, elles, ont besoin d'autre chose : nous l'avons décrit dans <a href="ia-transforme-les-metiers-plan-manager.html">le plan manager</a>.</p>
+
+<h2 id="reunir-son-codir-7" class="serif">Réunir son CODIR sur ses propres décisions</h2>
+<p>La démarche qui fonctionne est moins spectaculaire qu'une démonstration, et elle prend une demi-journée.</p>
+<ol>
+  <li>Choisir un processus réel de l'entreprise, pas un cas d'école : les devis, les appels d'offres, le service client, la facturation.</li>
+  <li>Le dérouler devant le comité, étape par étape, jusqu'à identifier où le temps se perd.</li>
+  <li>Répondre aux cinq questions, par écrit, pour ce processus-là.</li>
+  <li>Noter ce qui n'a pas pu être tranché : c'est la liste de ce qu'il faut mesurer avant de décider.</li>
+  <li>Fixer la date de la décision suivante.</li>
+</ol>
+<p>Ce qui change par rapport à une présentation générique : le comité ne regarde pas un outil, il regarde son propre fonctionnement. C'est la raison pour laquelle nous travaillons toujours sur les processus du client, et jamais sur une démonstration — voir <a href="methode.html">la méthode</a>.</p>
+
+<h2 id="questions-frequentes-8" class="serif">Questions fréquentes</h2>
+<h3>Faut-il former le CODIR avant les équipes ?</h3>
+<p>Dans l'ordre, oui, mais pas longuement. Une demi-journée suffit à trancher les cinq questions sur un premier processus. Former les équipes avant que la direction ait fixé le périmètre et le niveau de contrôle revient à leur demander d'arbitrer à sa place.</p>
+<h3>Notre entreprise fait 40 personnes : ce modèle est-il transposable ?</h3>
+<p>Les quatre parcours de Schneider Electric se réduisent à deux dans une PME : un socle commun court, et un temps spécifique pour ceux qui décident. Ce qui compte n'est pas le nombre de parcours, c'est de ne pas confondre comprendre l'IA et décider de son usage.</p>
+<h3>Comment savoir si notre comité est prêt ?</h3>
+<p>Posez-lui les cinq questions sur un projet en cours. S'il peut y répondre par écrit en une page, il pilote. Si les réponses commencent par « il faudrait voir avec le prestataire », il ne pilote pas encore. L'<a href="diagnostic.html">auto-diagnostic</a> couvre ce point parmi d'autres.</p>
+      </div>
+      <section class="art-cta">
+        <p class="eyebrow">Et chez vous ?</p>
+        <p>Si ce que vous venez de lire résonne avec votre situation, trente minutes d'échange valent mieux que six mois d'investissement mal ciblé.</p>
+        <a class="btn btn-primary" href="contact.html">Planifier un échange →</a>
+      </section>
+      <section class="related">
+        <p class="eyebrow">À lire ensuite</p>
+        <div class="rel-grid">
+          <a href="budget-ia-2027.html">
+            <span class="k">Budget</span>
+            <span class="t">Construire une enveloppe IA défendable</span>
+          </a>
+          <a href="ia-transforme-les-metiers-plan-manager.html">
+            <span class="k">Management</span>
+            <span class="t">L'IA transforme les métiers : le plan manager</span>
+          </a>
+          <a href="contact.html">
+            <span class="k">Échanger</span>
+            <span class="t">Une demi-journée pour trancher les cinq questions</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <span class="logo"><picture><source srcset="logo-thinkup-web-dark.png" media="(prefers-color-scheme: dark)"><img src="logo-thinkup-web.png" alt="Think'UP" width="138" height="137" class="logo-img logo-img-foot"></picture></span>
+      <p>Conseil en adoption de l'IA pour les dirigeants de PME et d'ETI. On mesure avant de recommander — c'est la seule règle de la maison.</p>
+    </div>
+    <div class="foot-col">
+      <span class="eyebrow">Le site</span>
+      <a href="methode.html">La méthode</a>
+      <a href="offres.html">Les offres</a>
+      <a href="resultats.html">Résultats</a>
+      <a href="ressources.html">Ressources</a>
+      <a href="blog.html">Blog</a>
+      <a href="appli/">L'application</a>
+    </div>
+    <div class="foot-col">
+      <span class="eyebrow">En savoir plus</span>
+      <a href="diagnostic.html">L'auto-diagnostic</a>
+      <a href="patrick.html">Patrick Langlais</a>
+      <a href="consultant-ia-versailles.html">Consultant IA à Versailles</a>
+      <a href="faq.html">Questions fréquentes</a>
+      <a href="boutique.html">La boutique</a>
+      <a href="ai-act.html">L'AI Act</a>
+    </div>
+    <div class="foot-col">
+      <span class="eyebrow">Me joindre</span>
+      <a href="mailto:patrick@thinkupcom.com">patrick@thinkupcom.com</a>
+      <a href="tel:+33782484354">+33 7 82 48 43 54</a>
+      <a href="https://www.linkedin.com/in/patrick-langlais-9886444a/" rel="noopener" target="_blank">LinkedIn</a>
+      <a href="https://calendly.com/patrick-langlais/me-parler-30-min" target="_blank" rel="noopener">Me parler 30 min</a>
+      <span>Versailles, France</span>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>&copy; 2026 Think'UP — Patrick Langlais &middot; Versailles</span>
+    <span class="foot-legal"><a href="mentions-legales.html">Mentions légales</a><a href="politique-confidentialite.html">Confidentialité</a><a href="cgv.html">CGV</a></span>
+  </div>
+</footer>
+</body>
+</html>
