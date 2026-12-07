@@ -7,7 +7,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="Favikon-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="Favikon-512.png">
 <title>Offres et tarifs du conseil IA PME | Think'UP</title>
-<meta name="description" content="Atelier Déclic IA (2–3h), Diagnostic Index Iceberg (3–6 semaines), Pilotage IA : chaque mission est chiffrée par écrit après un premier échange, à prix fixe. TVA 20 % en sus.">
+<meta name="description" content="Un outil d'IA livré et une équipe formée en 30 jours, prix fixe. Atelier Déclic IA, Diagnostic Index Iceberg et Pilotage IA en complément. Chaque mission chiffrée par devis.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://think-up.fr/boutique.html">
 <meta property="og:type" content="website">
@@ -24,11 +24,15 @@
      par devis. Ne pas réintroduire de champ de prix dans les Offer ci-dessous
      sans décision contraire de Patrick : les montants sont redevenus internes. -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Service","name":"Conseil en adoption de l'IA pour PME/ETI","provider":{"@type":"LocalBusiness","name":"Think'UP","url":"https://think-up.fr/","telephone":"+33782484354","email":"patrick@thinkupcom.com","address":{"@type":"PostalAddress","streetAddress":"22 rue Victor Hugo","addressLocality":"Versailles","addressRegion":"Île-de-France","postalCode":"78000","addressCountry":"FR"}},"areaServed":"France","hasOfferCatalog":{"@type":"OfferCatalog","name":"Offres Think'UP","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Atelier Déclic IA utile","description":"Atelier de 2 à 3 heures pour identifier et prioriser 3 à 5 cas d'usage IA concrets."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Diagnostic & cadrage Index Iceberg","description":"Diagnostic complet des processus sur 3 à 6 semaines : cartographie, business cases et roadmap IA priorisée par ROI."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Pilotage IA & réseau de freelances","description":"Pilotage de la mise en œuvre des projets IA jusqu'au ROI mesuré, en forfait ou en régie."}}]}}
+{"@context":"https://schema.org","@type":"Service","name":"Conseil en adoption de l'IA pour PME/ETI","provider":{"@type":"LocalBusiness","name":"Think'UP","url":"https://think-up.fr/","telephone":"+33782484354","email":"patrick@thinkupcom.com","address":{"@type":"PostalAddress","streetAddress":"22 rue Victor Hugo","addressLocality":"Versailles","addressRegion":"Île-de-France","postalCode":"78000","addressCountry":"FR"}},"areaServed":"France","hasOfferCatalog":{"@type":"OfferCatalog","name":"Offres Think'UP","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Un outil livré, une équipe formée","description":"Une tâche réelle choisie avec le dirigeant, l'outil d'IA qui la prend en charge construit et installé sur place, et les personnes concernées formées à s'en servir. 30 jours, prix fixe donné par écrit avant de commencer."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Atelier Déclic IA utile","description":"Atelier de 2 à 3 heures pour identifier et prioriser 3 à 5 cas d'usage IA concrets."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Diagnostic & cadrage Index Iceberg","description":"Diagnostic complet des processus sur 3 à 6 semaines : cartographie, business cases et roadmap IA priorisée par ROI."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Pilotage IA & réseau de freelances","description":"Pilotage de la mise en œuvre des projets IA jusqu'au ROI mesuré, en forfait ou en régie."}}]}}
 </script>
 <style>
 /* ── BOUTIQUE ONLY ─────────────────────────── */
 .shop-card{display:flex;flex-direction:column}
+/* L'offre principale occupe la ligne entiere ; les trois missions
+   complementaires se rangent sur la ligne suivante (la grille de
+   style-legacy.css est figee a 3 colonnes, et passe a 1 sur mobile). */
+.off-grid>.shop-card:first-child{grid-column:1 / -1}
 .buy-zone{margin-top:auto;padding-top:1.5rem;border-top:1.5px solid var(--border);display:flex;flex-direction:column;gap:.8rem}
 .buy-price{font-family:var(--ff-d);font-size:1.6rem;font-weight:400;color:var(--text);line-height:1.15;max-width:none}
 .buy-price-sub{display:block;font-family:var(--ff-b);font-size:.78rem;color:var(--text-mu);margin-top:.2rem}
@@ -97,22 +101,38 @@
 <section class="page-hero"><div class="container"><div class="page-hero-in reveal">
   <span class="label">La boutique</span>
   <h1>Choisir votre offre,<br><span class="grad-text">simplement</span></h1>
-  <p>Choisissez votre étape et demandez votre devis — réponse sous 24 h ouvrées. Chaque mission est chiffrée par écrit après un premier échange, à prix fixe, avant que quoi que ce soit ne commence.</p>
+  <p>Demandez votre devis — réponse sous 24 h ouvrées. Chaque mission est chiffrée par écrit après un premier échange, à prix fixe, avant que quoi que ce soit ne commence.</p>
 </div></div></section>
 
 <!-- CATALOGUE -->
 <section class="section-gap" aria-labelledby="shop-h2"><div class="container">
   <div class="sec-hd reveal">
-    <h2 id="shop-h2">Trois offres, un chemin vers le ROI</h2>
-    <p>Chaque offre peut être engagée indépendamment. Le détail complet des contenus et livrables est présenté sur la page <a href="offres.html">Offres</a>.</p>
-    <p>L'offre principale, <a href="offres.html#outil-30-jours">« Un outil livré, une équipe formée en 30 jours »</a>, se chiffre par écrit après un premier échange.</p>
+    <h2 id="shop-h2">Une offre principale, et les missions qui l'entourent</h2>
+    <p>L'offre principale livre un outil qui tourne. Les autres missions existent pour ceux qui ont besoin d'y voir clair avant, ou d'aller plus loin après — rien n'oblige à les enchaîner. Le détail complet des contenus et livrables est présenté sur la page <a href="offres.html">Offres</a>.</p>
   </div>
 
   <div class="off-grid">
 
-    <!-- OFFRE 1 : ATELIER -->
-    <article class="card shop-card reveal" aria-labelledby="shop-atelier">
-      <div class="off-step">Étape 01</div>
+    <!-- OFFRE PRINCIPALE : OUTIL LIVRÉ EN 30 JOURS -->
+    <article class="card-feat shop-card reveal" aria-labelledby="shop-outil">
+      <div class="off-step">L'offre principale</div>
+      <h3 id="shop-outil" class="off-title">Un outil livré, une équipe formée</h3>
+      <div class="off-fmt">30 jours à compter de la réunion de lancement · dirigeants de TPE, PME et ETI</div>
+      <p class="off-desc">On choisit ensemble une tâche réelle, celle qui vous coûte le plus de temps. Je construis l'outil qui la prend en charge, je l'installe chez vous, et je forme les personnes qui vont s'en servir. Vous ne repartez pas avec un rapport.</p>
+      <ul class="off-list">
+        <li>Une tâche réelle, choisie avec vous</li>
+        <li>L'outil construit et installé chez vous</li>
+        <li>Les personnes concernées formées à s'en servir</li>
+      </ul>
+      <div class="buy-zone">
+        <p class="buy-price">Sur devis<span class="buy-price-sub">Prix fixe, donné par écrit avant de commencer</span></p>
+        <a href="contact.html" class="off-link">En parler 30 minutes →</a>
+      </div>
+    </article>
+
+    <!-- OFFRE : ATELIER -->
+    <article class="card shop-card reveal d1" aria-labelledby="shop-atelier">
+      <div class="off-step">Pour y voir clair d'abord</div>
       <h3 id="shop-atelier" class="off-title">Atelier Déclic IA utile</h3>
       <div class="off-fmt">2–3h · en présentiel · direction + managers clés</div>
       <p class="off-desc">Une vision claire de ce que l'IA peut apporter à votre entreprise spécifiquement. Vous repartez avec 3 à 5 cas d'usage concrets, priorisés, avec risques et conditions de réussite.</p>
@@ -127,9 +147,9 @@
       </div>
     </article>
 
-    <!-- OFFRE 2 : DIAGNOSTIC -->
-    <article class="card-feat shop-card reveal d1" aria-labelledby="shop-diagnostic">
-      <div class="off-step">Étape 02</div>
+    <!-- OFFRE : DIAGNOSTIC -->
+    <article class="card shop-card reveal d2" aria-labelledby="shop-diagnostic">
+      <div class="off-step">Pour une vue complète</div>
       <h3 id="shop-diagnostic" class="off-title">Diagnostic &amp; cadrage Index Iceberg</h3>
       <div class="off-fmt">3–6 semaines selon périmètre · rapport + restitution CODIR</div>
       <p class="off-desc">Diagnostic complet de vos processus par observation directe : chaque tâche visible et invisible est cartographiée, mesurée et évaluée. Business case documenté pour chaque projet IA.</p>
@@ -144,9 +164,9 @@
       </div>
     </article>
 
-    <!-- OFFRE 3 : PILOTAGE (sur mesure, jamais achetable en ligne) -->
-    <article class="card shop-card reveal d2" aria-labelledby="shop-pilotage">
-      <div class="off-step">Étape 03</div>
+    <!-- OFFRE : PILOTAGE (sur mesure, jamais achetable en ligne) -->
+    <article class="card shop-card reveal d3" aria-labelledby="shop-pilotage">
+      <div class="off-step">Pour aller au bout</div>
       <h3 id="shop-pilotage" class="off-title">Pilotage IA &amp; réseau de freelances</h3>
       <div class="off-fmt">Forfait ou régie · 90 jours jusqu'au ROI mesuré</div>
       <p class="off-desc">Think'UP sécurise l'exécution de vos projets IA : sélection des experts, cahiers des charges métier, pilotage des livrables et mesure des résultats. Un interlocuteur unique.</p>
@@ -177,7 +197,7 @@
 <section style="padding:0 0 6rem"><div class="container">
   <div class="cta-strip reveal">
     <span class="label">Un doute sur l'offre adaptée ?</span>
-    <h2>30 minutes pour choisir la bonne étape</h2>
+    <h2>30 minutes pour choisir la bonne mission</h2>
     <p>Un échange direct avec Patrick Langlais pour identifier l'offre la plus utile à votre stade — sans engagement.</p>
     <div class="btn-row" style="justify-content:center"><a href="contact.html" class="btn-p">Planifier un échange →</a><a href="offres.html" class="btn-g">Voir le détail des offres</a></div>
   </div>
