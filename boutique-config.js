@@ -61,10 +61,10 @@ window.BOUTIQUE_CONFIG = {
 
     /* ── Offre 1 : Atelier Déclic IA (2–3 h) ─────────────────────
        Achetable en ligne dès que prixEUR et paymentUrl sont remplis.
-       Exemple : prixEUR: 1500, paymentUrl: "https://pay.qonto.com/..." */
+       Exemple : prixEUR: <montant HT>, paymentUrl: "https://pay.qonto.com/..." */
     atelier: {
       label: "Atelier Déclic IA utile",
-      prixEUR: 1200,      // prix HT (TVA 20 % en sus)
+      prixEUR: null,      // aucun prix public : decision du 07/12/2026, chiffrage par devis
       paymentUrl: ""      // ← coller ici l'URL Qonto/Stripe (compte PL Holding)
     },
 
@@ -73,7 +73,7 @@ window.BOUTIQUE_CONFIG = {
        ou laissé sur devis si le prix dépend du périmètre. */
     diagnostic: {
       label: "Diagnostic & cadrage Index Iceberg",
-      prixEUR: 6900,      // prix HT (TVA 20 % en sus)
+      prixEUR: null,      // aucun prix public : decision du 07/12/2026, chiffrage par devis
       paymentUrl: ""      // ← coller ici l'URL Qonto/Stripe (compte PL Holding)
     },
 
