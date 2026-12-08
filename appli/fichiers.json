@@ -1,6 +1,6 @@
 {
  "scripts": [
-  "js/pages.js?v=e44226be32"
+  "js/pages.js?v=1e43beb6d8"
  ],
  "fichiers": [
   "img/icone-180.png",
@@ -11,6 +11,7 @@
   "img/patrick-portrait-sm.webp",
   "img/patrick-portrait.webp",
   "img/site/photo-patrick.jpg",
+  "img/site/qr-appli.png",
   "documents/ThinkUP_6_usages_IA_par_metier.pdf",
   "documents/ThinkUP_Checklist_AI_Act.pdf"
  ]

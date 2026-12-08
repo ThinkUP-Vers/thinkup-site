@@ -156,6 +156,7 @@ function reecrireAdresses(principal, pieces) {
     if (/^(#|https?:|mailto:|tel:|data:)/i.test(url)) return tout;
     if (url.startsWith('/')) return attr + '="' + SITE + url + '"';
     if (/^[\w-]+\.html(#[\w%.-]*)?$/i.test(url)) return tout; // lien interne : géré par le routeur de l'appli
+    if (url.endsWith('/')) return attr + '="' + SITE + '/' + url + '"'; // dossier du site (ex. « appli/ ») : lien absolu
     // Seuls les documents PDF sont rangés dans un sous-dossier du site ; toute autre adresse
     // relative « profonde » (inattendue) reste pointée vers le site, en absolu.
     if (path.posix.dirname(url) !== '.' && !/^documents\/[\w.-]+\.pdf$/i.test(url)) return attr + '="' + SITE + '/' + url + '"';

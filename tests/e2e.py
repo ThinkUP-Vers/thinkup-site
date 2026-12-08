@@ -505,7 +505,7 @@ def parcours_contenu(navigateur):
     e.ouvrir()
     texte = e.texte()
     verifier("un outil d'ia qui tourne chez vous en 30 jours" in texte and "on mesure avant d'investir" in texte, "Accueil : accroche absente")
-    verifier(e.page.locator(".reference").count() == 4 and e.page.locator(".offre-carte").count() == 3 and e.page.locator(".preuve").count() == 3, "Accueil : références, offres ou preuves manquantes")
+    verifier(e.page.locator(".reference").count() == 3 and e.page.locator(".offre-carte").count() == 3 and e.page.locator(".preuve").count() == 3, "Accueil : références, offres ou preuves manquantes")
     verifier(e.page.locator(".points li").count() == 4, "Accueil : le constat en quatre points est absent")
     verifier(e.page.evaluate("Array.from(document.images).filter(i => i.offsetWidth > 0 && (!i.complete || i.naturalWidth === 0)).length") == 0, "Accueil : image non chargée")
     verifier(e.page.evaluate("Array.from(document.images).filter(i => i.offsetWidth > 0).length") >= 1 and "think'up" in (e.page.text_content("#marque") or "").lower().replace("\n", ""),
@@ -527,24 +527,21 @@ def parcours_contenu(navigateur):
 
     e.aller("#/offres")
     texte = chiffres(e.page.inner_text("#contenu"))
-    verifier("1200€" in texte and "6900€" in texte and e.page.locator(".offre-lien").count() == 7, "Offres : liste ou tarifs inattendus")
+    # Depuis le 07/12/2026, aucune offre n'affiche de prix (boutique « sur devis »).
+    verifier("€" not in texte and e.page.locator(".offre-lien").count() == 7, "Offres : liste inattendue ou prix affiché à tort")
     verifier(e.page.locator(".questions details").count() == 4, "Offres : 4 questions fréquentes attendues")
     e.capture("offres")
     e.page.click('.offre-lien[href="#/offres/atelier"]')
     e.attendre()
-    verifier("atelier déclic ia" in e.texte() and "tarif" in e.texte() and "commander par e-mail" in e.texte() and "1200€" in e.nombre(".prix"), "Offre Atelier : fiche ou tarif incomplet")
-    verifier("commande%20%e2%80%93%20atelier%20d%c3%a9clic" in e.page.get_attribute('a[href^="mailto:"][href*="Commande"]', "href").lower(), "Offre Atelier : commande par e-mail mal préremplie")
+    verifier("atelier déclic ia" in e.texte(), "Offre Atelier : fiche absente")
     verifier(e.page.locator(".livres li").count() == 5, "Offre Atelier : 5 points « ce que vous en retirez » attendus")
     e.capture("offre-atelier")
-    # Tarif : même affichage que la boutique du site. Le 27/11/2026, l'appli affichait encore
-    # « TVA non applicable » sous des prix soumis à la TVA depuis le 24/11.
-    cfg = e.page.evaluate("window.TU_DONNEES.boutique")
+    # Sur devis : ni prix ni bouton de commande, tant que boutique-config.js ne porte pas de prix.
     for cle in ("atelier", "diagnostic"):
         if cle == "diagnostic":
             e.aller("#/offres/diagnostic")
-        montant, mention = prix_attendus(cfg, cle)
-        prix = e.nombre(".prix")
-        verifier(montant in prix and mention in prix, f"Offre {cle} : tarif affiché « {prix[:90]} », attendu « {montant} {mention} »")
+        verifier(e.page.locator(".prix").count() == 0 and e.page.locator('a[href^="mailto:"][href*="Commande"]').count() == 0,
+                 f"Offre {cle} : prix ou commande affichés alors que la boutique est sur devis")
     e.aller("#/offres/outil-30-jours")
     verifier("prix fixe" in e.texte() and e.page.locator(".prix").count() == 0, "Offre principale : un prix affiché à tort, ou format absent")
     verifier(e.page.get_attribute(".boutons a.btn-primary", "href").startswith("https://calendly.com/"), "Offre principale : le bouton doit mener à la prise de rendez-vous")
