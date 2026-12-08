@@ -67,6 +67,7 @@ The expected output of the main offer is a tool in service and a trained team. T
 ## Published blog articles
 
 <!-- PUBLISHED_ARTICLES_START -->
+- [Votre CODIR sait-il piloter l'IA ? Les 5 décisions qu'il ne peut pas déléguer](https://think-up.fr/codir-piloter-ia-cinq-decisions.html)
 - [Budget IA 2027 : construire une enveloppe défendable](https://think-up.fr/budget-ia-2027.html)
 - [L'IA transforme les métiers : le plan manager](https://think-up.fr/ia-transforme-les-metiers-plan-manager.html)
 - [Quels processus automatiser en premier ?](https://think-up.fr/quels-processus-automatiser.html)
