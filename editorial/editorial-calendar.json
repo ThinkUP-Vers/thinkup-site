@@ -213,6 +213,18 @@
       "sourceLinkedIn": "https://www.linkedin.com/feed/update/urn:li:activity:7534523969975005184/"
     },
     {
+      "slug": "outils-ia-changements-decembre-2026",
+      "image": "blog-images/article-18.jpg",
+      "scheduled": true,
+      "publishDate": "2026-12-16",
+      "category": "Gouvernance",
+      "icon": "🔧",
+      "readTime": "6 min",
+      "title": "Vos outils IA ont changé en décembre : 3 réglages à vérifier",
+      "summary": "Claude ouvert dans Copilot, GPTs arrêtés, Gems en sursis : trois changements imposés par les éditeurs, et le minimum à faire pour garder la main.",
+      "metaDescription": "Claude activé dans Copilot, fin des GPTs personnalisés, Gems remplacés par des skills : ce que ces changements imposent à votre entreprise."
+    },
+    {
       "slug": "formation-ia-par-role-pme",
       "image": "blog-images/article-17.jpg",
       "scheduled": true,
