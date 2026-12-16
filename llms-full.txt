@@ -69,6 +69,7 @@ Public corroboration: https://www.linkedin.com/posts/raphaelmansuy_incredibly-ho
 ## Published blog articles
 
 <!-- PUBLISHED_ARTICLES_START -->
+- [Vos outils IA ont changé en décembre : 3 réglages à vérifier](https://think-up.fr/outils-ia-changements-decembre-2026.html)
 - [Votre CODIR sait-il piloter l'IA ? Les 5 décisions qu'il ne peut pas déléguer](https://think-up.fr/codir-piloter-ia-cinq-decisions.html)
 - [Budget IA 2027 : construire une enveloppe défendable](https://think-up.fr/budget-ia-2027.html)
 - [L'IA transforme les métiers : le plan manager](https://think-up.fr/ia-transforme-les-metiers-plan-manager.html)
