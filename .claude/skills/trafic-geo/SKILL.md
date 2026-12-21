@@ -31,8 +31,9 @@ dans le dépôt : `rapport.py` refuse d'y écrire. L'historique de la tendance e
    La clé est dans la consigne de la tâche planifiée, jamais dans le dépôt. En cas d'échec (404 : secret
    `STATS_KEY` non déployé), continuer sans `--stats`.
 2. **SEO** : `python3 -I .claude/skills/visibilite-site/scripts/controle_seo.py --json > $W/seo.json`.
-   Si Patrick a déposé un export Search Console (Google Sheets « Search Console think-up AAAA-MM »), le lire
-   avec le connecteur Google Sheets et citer les 10 premières requêtes et pages dans le message de rendu.
+   Export Search Console (Performances > 3 derniers mois > Exporter > Google Sheets, fait par Patrick) : le
+   trouver avec le connecteur Google Drive (`title contains 'Performance-on-Search'`, le plus récent) et le lire
+   avec `read_file_content` (le connecteur Sheets ne l'ouvre pas). Citer les 10 premières requêtes et pages.
 3. **Panel GEO** : pour chaque question de `references/panel-geo.json`, une recherche web (`WebSearch`,
    mode standard, les 15 dans le même tour). Noter si une page de think-up.fr figure dans les résultats (rang,
    URL) et les 5 premiers domaines cités. Écrire `$W/panel.json` au format de `exemple/panel.json`, avec la
