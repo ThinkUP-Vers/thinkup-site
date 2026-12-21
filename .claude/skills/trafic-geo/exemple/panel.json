@@ -1,0 +1,217 @@
+{
+ "version": 1,
+ "date": "2026-12-21",
+ "methode": "recherche web de l'outil de recherche de Claude (index à dominante américaine, résultats non localisés en France), 15 à 25 premiers résultats par question ; think-up.fr compté comme cité s'il figure parmi eux. Proxy des sources lues par les assistants à recherche web, pas la réponse exacte de chaque assistant.",
+ "resultats": [
+  {
+   "id": "q01",
+   "question": "Think'UP conseil IA",
+   "cite": false,
+   "rang": null,
+   "url": null,
+   "domaines": [
+    "clickup.com",
+    "linkedin.com",
+    "rsm.global",
+    "welcometothejungle.com",
+    "kpmg.com"
+   ]
+  },
+  {
+   "id": "q02",
+   "question": "Patrick Langlais consultant IA",
+   "cite": false,
+   "rang": null,
+   "url": null,
+   "domaines": [
+    "malt.fr",
+    "linkedin.com",
+    "podcast.ausha.co",
+    "blg.com",
+    "fiverr.com"
+   ]
+  },
+  {
+   "id": "q03",
+   "question": "consultant IA Versailles",
+   "cite": false,
+   "rang": null,
+   "url": null,
+   "domaines": [
+    "malt.fr",
+    "freelancermap.com",
+    "the-intelligence-academy.com",
+    "uvsq.fr",
+    "francetravail.fr"
+   ]
+  },
+  {
+   "id": "q04",
+   "question": "cabinet de conseil en intelligence artificielle Yvelines",
+   "cite": false,
+   "rang": null,
+   "url": null,
+   "domaines": [
+    "welcometothejungle.com",
+    "innowise.com",
+    "aisuperior.com",
+    "kpmg.com",
+    "francenum.gouv.fr"
+   ]
+  },
+  {
+   "id": "q05",
+   "question": "consultant IA pour PME",
+   "cite": false,
+   "rang": null,
+   "url": null,
+   "domaines": [
+    "torontomu.ca",
+    "salesforce.com",
+    "malt.fr",
+    "aisuperior.com",
+    "clickforest.com"
+   ]
+  },
+  {
+   "id": "q06",
+   "question": "audit IA entreprise PME",
+   "cite": false,
+   "rang": null,
+   "url": null,
+   "domaines": [
+    "ibm.com",
+    "opcoep.fr",
+    "the-intelligence-academy.com",
+    "lespepitestech.com",
+    "siparex.com"
+   ]
+  },
+  {
+   "id": "q07",
+   "question": "formation IA pour dirigeants",
+   "cite": false,
+   "rang": null,
+   "url": null,
+   "domaines": [
+    "youschool.fr",
+    "em-lyon.com",
+    "hec.edu",
+    "clickup.com",
+    "orsys.fr"
+   ]
+  },
+  {
+   "id": "q08",
+   "question": "comment choisir un consultant en intelligence artificielle",
+   "cite": false,
+   "rang": null,
+   "url": null,
+   "domaines": [
+    "seahawkmedia.com",
+    "towardsdatascience.com",
+    "dev.to",
+    "lilachbullock.com",
+    "success.com"
+   ]
+  },
+  {
+   "id": "q09",
+   "question": "par où commencer l'IA dans une PME",
+   "cite": false,
+   "rang": null,
+   "url": null,
+   "domaines": [
+    "sas.com",
+    "salesforce.com",
+    "kmu.admin.ch",
+    "blog.workday.com",
+    "lejournaldesentreprises.com"
+   ]
+  },
+  {
+   "id": "q10",
+   "question": "comment mesurer le ROI d'un projet IA",
+   "cite": false,
+   "rang": null,
+   "url": null,
+   "domaines": [
+    "asana.com",
+    "leblogdudirigeant.com",
+    "rework.com",
+    "isaca.org",
+    "glean.com"
+   ]
+  },
+  {
+   "id": "q11",
+   "question": "quels processus automatiser avec l'IA en entreprise",
+   "cite": false,
+   "rang": null,
+   "url": null,
+   "domaines": [
+    "laposte.fr",
+    "microsoft.com",
+    "clickup.com",
+    "sage.com",
+    "slack.com"
+   ]
+  },
+  {
+   "id": "q12",
+   "question": "pourquoi les projets IA échouent en PME",
+   "cite": false,
+   "rang": null,
+   "url": null,
+   "domaines": [
+    "rcgt.com",
+    "journaldunet.com",
+    "tensoria.fr",
+    "lexisnexis.com",
+    "plateya.fr"
+   ]
+  },
+  {
+   "id": "q13",
+   "question": "quel budget prévoir pour l'IA en PME en 2027",
+   "cite": false,
+   "rang": null,
+   "url": null,
+   "domaines": [
+    "mission-open-data.fr",
+    "plateya.fr",
+    "payhawk.com",
+    "the-intelligence-academy.com",
+    "tensoria.fr"
+   ]
+  },
+  {
+   "id": "q14",
+   "question": "AI Act obligations PME",
+   "cite": false,
+   "rang": null,
+   "url": null,
+   "domaines": [
+    "donneespersonnelles.fr",
+    "artificialintelligenceact.eu",
+    "cms.law",
+    "digital-strategy.ec.europa.eu",
+    "vda.pt"
+   ]
+  },
+  {
+   "id": "q15",
+   "question": "ChatGPT en entreprise : faut-il une stratégie IA",
+   "cite": false,
+   "rang": null,
+   "url": null,
+   "domaines": [
+    "cbnews.fr",
+    "letemps.ch",
+    "lemondeinformatique.fr",
+    "journaldunet.com",
+    "cms.law"
+   ]
+  }
+ ]
+}

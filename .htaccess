@@ -43,6 +43,12 @@ RewriteRule ^cadrage-adoption-ia\.html$ https://think-up.fr/offres.html [L,R=301
 RewriteRule ^secteur-spiritueux\.html$ https://think-up.fr/offres.html [L,R=301]
 RewriteRule ^secteur-immobilier\.html$ https://think-up.fr/offres.html [L,R=301]
 RewriteRule ^secteur-avocats\.html$ https://think-up.fr/offres.html [L,R=301]
+# Cinq autres pages secteurs encore servies en 200 et indexées (export Search Console du 21/12/2026)
+RewriteRule ^secteur-production-video\.html$ https://think-up.fr/offres.html [L,R=301]
+RewriteRule ^secteur-expertise-comptable\.html$ https://think-up.fr/offres.html [L,R=301]
+RewriteRule ^secteur-assurances\.html$ https://think-up.fr/offres.html [L,R=301]
+RewriteRule ^secteur-organisation-seminaires\.html$ https://think-up.fr/offres.html [L,R=301]
+RewriteRule ^secteur-bien-etre-sante-coaching\.html$ https://think-up.fr/offres.html [L,R=301]
 
 
 # 2e. Slugs descriptifs des articles (refonte SEO aout 2026)
@@ -195,6 +201,12 @@ RewriteRule ^(editorial-content|scheduled-blog)/ - [F,L]
 # Deux copies de l'appli Meteo Pilote deposees a la main, sans lien depuis le site :
 # fermees le 03/12/2026 (doublon, INSTALLATION.md lisible). Retirer cette ligne pour rouvrir.
 RewriteRule ^(meteofusion|Meteopilote-deply)(/|$) - [F,L]
+# Mesure d'audience maison (mesure.php, stats.php) : les compteurs, la cle du
+# tableau de bord et la bibliotheque commune ne se lisent jamais en direct.
+RewriteRule ^mesure-data(/|$) - [F,L]
+<FilesMatch "^mesure-lib\.php$">
+  Require all denied
+</FilesMatch>
 <Files "publish-blog.php">
   Require all denied
 </Files>

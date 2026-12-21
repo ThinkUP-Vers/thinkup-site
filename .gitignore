@@ -37,3 +37,6 @@ prospection/
 /tests/captures/
 /tests/journal-mise-a-jour.log
 /outils/guide/node_modules/
+
+# Mesure d audience maison : compteurs (serveur uniquement)
+mesure-data/

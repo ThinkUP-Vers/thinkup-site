@@ -60,6 +60,11 @@ jobs:
             php -n editorial/tests/contact-delivery.php "$scenario"
           done
 
+      - name: Vérifier la mesure d'audience maison
+        run: |
+          php -n -l mesure.php && php -n -l mesure-lib.php && php -n -l stats.php
+          php -n editorial/tests/mesure.php
+
       - name: Vérifier le garde-fou expéditeur (mocks uniquement)
         run: python3 editorial/tests/brevo-sender.py
 
