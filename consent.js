@@ -62,7 +62,7 @@ function buildConsentBanner(){
   banner.setAttribute('role','dialog');
   banner.setAttribute('aria-label','Choix des cookies de mesure');
   banner.innerHTML =
-    '<p>Think\'UP utilise une mesure d\'audience sobre pour comprendre les pages utiles. Vous pouvez accepter ou refuser.</p>'+
+    '<p>Think\'UP compte les pages vues sans cookie ni identifiant. Avec votre accord, il utilise aussi Microsoft Clarity et Google Analytics pour mieux comprendre les pages utiles. Vous pouvez accepter ou refuser ces deux outils.</p>'+
     '<div class="cookie-actions">'+
     '<button class="cookie-btn" type="button" data-consent="no">Refuser</button>'+
     '<button class="cookie-btn primary" type="button" data-consent="yes">Accepter</button>'+

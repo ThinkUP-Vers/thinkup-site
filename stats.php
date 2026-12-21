@@ -174,7 +174,7 @@ $lien = fn(int $j) => '?cle=' . rawurlencode($_GET['cle']) . '&jours=' . $j;
   <p class="note">Mesure sans cookie : compteurs anonymes, ni adresse IP ni identifiant. Une « visite » est
   une arrivée depuis un autre site ou en accès direct ; un même visiteur revenu deux fois compte deux visites.
   Les pages ai-act, rgpd et diagnostic ne sont pas mesurées. Les visiteurs qui bloquent les scripts ou qui
-  activent « Global Privacy Control » ne sont pas comptés. Jours en temps universel (UTC).</p>
+  activent « Global Privacy Control » ou « Do Not Track » ne sont pas comptés. Jours en temps universel (UTC).</p>
 </main>
 </body>
 </html>

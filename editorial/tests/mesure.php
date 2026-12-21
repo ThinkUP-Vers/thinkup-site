@@ -40,7 +40,7 @@ verifier('Bing', mesure_source('www.bing.com', ''), 'Moteur : Bing');
 verifier('LinkedIn', mesure_source('www.linkedin.com', ''), 'Réseau : LinkedIn');
 verifier('LinkedIn raccourci', mesure_source('lnkd.in', ''), 'Réseau : LinkedIn');
 verifier('Campagne', mesure_source('', 'salon-2027'), 'Campagne : salon-2027');
-verifier('Autre site', mesure_source('cci-paris-idf.fr', ''), 'Site : cci-paris-idf.fr');
+verifier('Autre site jamais en clair', mesure_source('cci-paris-idf.fr', ''), 'Site : autre');
 verifier('Direct', mesure_source('', ''), 'Direct ou inconnu');
 verifier('Valeur hostile', mesure_source('<script>', '"><img>'), 'Direct ou inconnu');
 
@@ -64,8 +64,10 @@ verifier('aucune IP stockée', preg_match('/\d+\.\d+\.\d+\.\d+/', $brut), 0);
 // Purge à 25 mois
 file_put_contents($dossier . '/2024-10.json', '{"jours":{}}');
 file_put_contents($dossier . '/2024-12.json', '{"jours":{}}');
+file_put_contents($dossier . '/2024-11.json', '{"jours":{}}');
 mesure_purger($dossier, '2026-12');
 verifier('mois trop ancien purgé', is_file($dossier . '/2024-10.json'), false);
+verifier('mois à 25 mois purgé', is_file($dossier . '/2024-11.json'), false);
 verifier('mois dans la durée gardé', is_file($dossier . '/2024-12.json'), true);
 
 // Plafond de clés

@@ -86,8 +86,10 @@ function mesure_source(string $referent, string $utm): string
     if ($utm !== '' && preg_match('/^[a-z0-9._-]{1,40}$/', $utm)) {
         return 'Campagne : ' . $utm;
     }
-    if ($hote !== '' && $hote !== 'think-up.fr' && preg_match('/^[a-z0-9.-]{3,80}$/', $hote)) {
-        return 'Site : ' . $hote;
+    // Domaine inconnu : jamais en clair (un domaine personnel ou d'intranet pourrait
+    // désigner une personne ou une entreprise sur un site à faible trafic).
+    if ($hote !== 'think-up.fr' && preg_match('/^[a-z0-9.-]{3,253}$/', $hote)) {
+        return 'Site : autre';
     }
     return 'Direct ou inconnu';
 }
@@ -174,7 +176,7 @@ function mesure_purger(string $dossier, string $mois_courant): void
         ->modify('-' . MESURE_CONSERVATION_MOIS . ' months')->format('Y-m');
     foreach (glob($dossier . '/*.json') ?: [] as $fichier) {
         $m = basename($fichier, '.json');
-        if (preg_match('/^\d{4}-\d{2}$/', $m) && $m < $limite) {
+        if (preg_match('/^\d{4}-\d{2}$/', $m) && $m <= $limite) {
             @unlink($fichier);
         }
     }
