@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "note": "Questions types de dirigeants. Ne pas les reformuler d'une semaine à l'autre : la série ne vaut que si la question reste identique. Pour en changer, incrémenter la version (la comparaison repart de zéro). Aucun secteur cible, aucun prix.",
+  "questions": [
+    {"id": "q01", "theme": "marque", "texte": "Think'UP conseil IA"},
+    {"id": "q02", "theme": "marque", "texte": "Patrick Langlais consultant IA"},
+    {"id": "q03", "theme": "local", "texte": "consultant IA Versailles"},
+    {"id": "q04", "theme": "local", "texte": "cabinet de conseil en intelligence artificielle Yvelines"},
+    {"id": "q05", "theme": "offre", "texte": "consultant IA pour PME"},
+    {"id": "q06", "theme": "offre", "texte": "audit IA entreprise PME"},
+    {"id": "q07", "theme": "offre", "texte": "formation IA pour dirigeants"},
+    {"id": "q08", "theme": "offre", "texte": "comment choisir un consultant en intelligence artificielle"},
+    {"id": "q09", "theme": "question", "texte": "par où commencer l'IA dans une PME"},
+    {"id": "q10", "theme": "question", "texte": "comment mesurer le ROI d'un projet IA"},
+    {"id": "q11", "theme": "question", "texte": "quels processus automatiser avec l'IA en entreprise"},
+    {"id": "q12", "theme": "question", "texte": "pourquoi les projets IA échouent en PME"},
+    {"id": "q13", "theme": "question", "texte": "quel budget prévoir pour l'IA en PME en 2027"},
+    {"id": "q14", "theme": "conformite", "texte": "AI Act obligations PME"},
+    {"id": "q15", "theme": "question", "texte": "ChatGPT en entreprise : faut-il une stratégie IA"}
+  ]
+}

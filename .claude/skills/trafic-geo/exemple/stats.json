@@ -1,0 +1,68 @@
+{
+    "site": "think-up.fr",
+    "genere": "2026-12-21T15:32:49+00:00",
+    "periode": {
+        "du": "2026-12-15",
+        "au": "2026-12-21",
+        "jours": 7
+    },
+    "periode_precedente": {
+        "du": "2026-12-08",
+        "au": "2026-12-14",
+        "vues": 0,
+        "visites": 0,
+        "sources": []
+    },
+    "vues": 5,
+    "visites": 3,
+    "familles": {
+        "Moteur": 1,
+        "IA": 1,
+        "Réseau": 1
+    },
+    "sources": {
+        "Moteur : Google": 1,
+        "IA : ChatGPT": 1,
+        "Réseau : LinkedIn": 1
+    },
+    "pages": {
+        "offres.html": 2,
+        "blog.html": 2,
+        "index.html": 1
+    },
+    "entrees": {
+        "index.html": 1,
+        "blog.html": 1,
+        "offres.html": 1
+    },
+    "par_jour": {
+        "2026-12-15": {
+            "vues": 0,
+            "visites": 0
+        },
+        "2026-12-16": {
+            "vues": 0,
+            "visites": 0
+        },
+        "2026-12-17": {
+            "vues": 0,
+            "visites": 0
+        },
+        "2026-12-18": {
+            "vues": 0,
+            "visites": 0
+        },
+        "2026-12-19": {
+            "vues": 0,
+            "visites": 0
+        },
+        "2026-12-20": {
+            "vues": 0,
+            "visites": 0
+        },
+        "2026-12-21": {
+            "vues": 5,
+            "visites": 3
+        }
+    }
+}

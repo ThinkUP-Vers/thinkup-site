@@ -318,3 +318,17 @@ Le dépôt est public : aucun nom de client ni donnée de session dans ses fichi
 ```
 python3 -I .claude/skills/visibilite-site/scripts/controle_seo.py
 ```
+
+## Mesure d'audience sans cookie et rapport trafic, SEO et GEO
+
+`consent.js` envoie à `mesure.php` un compteur anonyme par page vue (page, domaine d'où vient la visite,
+`utm_source`), hors pages `noTrackPages` et hors signal Global Privacy Control. `mesure.php` n'écrit que des
+compteurs journaliers dans `mesure-data/AAAA-MM.json` sur le serveur (ni IP, ni navigateur, ni identifiant ;
+purge à 25 mois), dossier hors dépôt et fermé par `.htaccess`. Conditions CNIL d'exemption de consentement
+respectées : ne rien y ajouter (IP, identifiant, empreinte, horodatage fin) sans repasser par la CNIL et la
+politique de confidentialité. Lecture : `stats.php?cle=…` (clé = secret GitHub `STATS_KEY`, écrite dans
+`mesure-config.php` au déploiement ; sans secret, 404). Tests : `php -n editorial/tests/mesure.php`.
+
+Le skill `trafic-geo` (`/trafic-geo`, tâche planifiée hebdomadaire) assemble ces compteurs, le contrôle SEO
+et un panel GEO de 15 questions fixes (`references/panel-geo.json`) en un rapport DOCX hors dépôt
+(`/mnt/project-files/trafic/`). Contrôle de non-régression : voir son `SKILL.md`.

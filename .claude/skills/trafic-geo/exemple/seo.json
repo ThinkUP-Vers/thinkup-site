@@ -1,0 +1,52 @@
+[
+ {
+  "gravite": "moyenne",
+  "fichier": "cgv-2026-11-20.html",
+  "probleme": "absente du sitemap.xml"
+ },
+ {
+  "gravite": "moyenne",
+  "fichier": "cgv.html",
+  "probleme": "aucun JSON-LD"
+ },
+ {
+  "gravite": "basse",
+  "fichier": "boutique.html",
+  "probleme": "meta description 173 car. (cible 70-160)"
+ },
+ {
+  "gravite": "basse",
+  "fichier": "codir-piloter-ia-cinq-decisions.html",
+  "probleme": "title long (88 car.)"
+ },
+ {
+  "gravite": "basse",
+  "fichier": "codir-piloter-ia-cinq-decisions.html",
+  "probleme": "meta description 171 car. (cible 70-160)"
+ },
+ {
+  "gravite": "basse",
+  "fichier": "editorial/scheduled-blog/codir-piloter-ia-cinq-decisions.html",
+  "probleme": "title long (88 car.)"
+ },
+ {
+  "gravite": "basse",
+  "fichier": "editorial/scheduled-blog/codir-piloter-ia-cinq-decisions.html",
+  "probleme": "meta description 171 car. (cible 70-160)"
+ },
+ {
+  "gravite": "basse",
+  "fichier": "editorial/scheduled-blog/formation-ia-par-role-pme.html",
+  "probleme": "title long (73 car.)"
+ },
+ {
+  "gravite": "basse",
+  "fichier": "editorial/scheduled-blog/outils-ia-changements-decembre-2026.html",
+  "probleme": "title long (71 car.)"
+ },
+ {
+  "gravite": "basse",
+  "fichier": "outils-ia-changements-decembre-2026.html",
+  "probleme": "title long (71 car.)"
+ }
+]

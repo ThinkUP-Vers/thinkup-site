@@ -1,0 +1,23 @@
+[
+ {
+  "action": "Créer un profil Malt pour Patrick (consultant IA, Versailles, PME et ETI) pointant vers think-up.fr",
+  "pourquoi": "Malt occupe la majorité des résultats sur « consultant IA Versailles », « consultant IA pour PME » et sur le nom de Patrick : c'est la source que les IA lisent sur ces questions",
+  "effort": "1 h",
+  "certitude": "probable",
+  "qui": "Patrick"
+ },
+ {
+  "action": "Déposer la candidature Activateur France Num (brouillon à préparer par Claude)",
+  "pourquoi": "francenum.gouv.fr apparaît sur « cabinet de conseil en IA Yvelines » avec une fiche d'activateur concurrent ; domaine public très repris par les IA",
+  "effort": "2 h",
+  "certitude": "probable",
+  "qui": "Patrick"
+ },
+ {
+  "action": "Proposer une tribune au Journal du Net ou au Blog du Dirigeant sur l'échec des projets IA ou le calcul du ROI (texte préparé par Claude)",
+  "pourquoi": "journaldunet.com et leblogdudirigeant.com sont cités sur trois questions où le site a déjà un article (erreurs-projets-ia-pme, calculer-roi-ia) ; une tribune signée crée une mention tierce",
+  "effort": "3 h",
+  "certitude": "incertain",
+  "qui": "Patrick"
+ }
+]

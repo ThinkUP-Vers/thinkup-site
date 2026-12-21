@@ -37,3 +37,7 @@ prospection/
 /tests/captures/
 /tests/journal-mise-a-jour.log
 /outils/guide/node_modules/
+
+# Mesure d audience maison : cle du tableau de bord (generee au deploiement) et compteurs
+mesure-config.php
+mesure-data/

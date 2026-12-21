@@ -79,8 +79,29 @@ function buildConsentBanner(){
   document.body.appendChild(banner);
 }
 
+/* Mesure d'audience maison, sans cookie ni stockage (mesure.php) : un compteur
+   anonyme par page vue, et la source de la visite quand le visiteur arrive
+   d'un autre site. Aucun identifiant, aucune adresse IP conservee : exemptee
+   de consentement selon les conditions de la CNIL, elle ne depend donc pas du
+   bandeau. Respecte les pages sans mesure et le signal Global Privacy Control.
+   Pour la retirer : supprimer cette fonction et son appel, puis incrementer
+   le ?v= de consent.js dans toutes les pages. */
+function countPageView(){
+  if(location.hostname !== 'think-up.fr') return;
+  if(navigator.globalPrivacyControl === true || navigator.doNotTrack === '1') return;
+  if(!navigator.sendBeacon) return;
+  var refHost = '';
+  try { if(document.referrer) refHost = new URL(document.referrer).hostname; } catch(e){}
+  var utm = '';
+  try { utm = (new URLSearchParams(location.search).get('utm_source') || '').slice(0,40); } catch(e){}
+  var entree = refHost !== location.hostname && refHost !== 'www.think-up.fr';
+  var corps = JSON.stringify({p: location.pathname, e: entree ? 1 : 0, r: entree ? refHost : '', u: entree ? utm : ''});
+  try { navigator.sendBeacon('/mesure.php', new Blob([corps], {type:'text/plain'})); } catch(e){}
+}
+
 document.addEventListener('DOMContentLoaded',function(){
   if(isNoTrackPage()) return;
+  countPageView();
   if(localStorage.getItem(consentKey) === 'yes') loadAnalytics();
   buildConsentBanner();
 });
