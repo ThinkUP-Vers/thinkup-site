@@ -76,7 +76,7 @@ def cmd_stats(args):
         with urllib.request.urlopen(req, timeout=30) as r:
             data = json.loads(r.read().decode("utf-8"))
     except urllib.error.HTTPError as e:
-        erreur(f"stats.php a répondu {e.code}" + (" : clé refusée ou secret STATS_KEY non déployé" if e.code == 404 else ""))
+        erreur(f"stats.php a répondu {e.code}" + (" : clé refusée ou mesure pas encore en ligne" if e.code == 404 else ""))
     except (urllib.error.URLError, ValueError) as e:
         erreur(f"stats.php injoignable ou réponse illisible ({e})")
     sortie = hors_depot(args.sortie)

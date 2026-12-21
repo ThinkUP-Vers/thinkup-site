@@ -28,8 +28,8 @@ dans le dépôt : `rapport.py` refuse d'y écrire. L'historique de la tendance e
 ## Étapes
 
 1. **Trafic** : `THINKUP_STATS_KEY=<clé> python3 -I $S/scripts/rapport.py stats --jours 7 --sortie $W/stats.json`.
-   La clé est dans la consigne de la tâche planifiée, jamais dans le dépôt. En cas d'échec (404 : secret
-   `STATS_KEY` non déployé), continuer sans `--stats`.
+   La clé est dans la consigne de la tâche planifiée, jamais dans le dépôt. En cas d'échec (404 : clé refusée,
+   ou PR non encore en ligne), continuer sans `--stats`.
 2. **SEO** : `python3 -I .claude/skills/visibilite-site/scripts/controle_seo.py --json > $W/seo.json`.
    Export Search Console (Performances > 3 derniers mois > Exporter > Google Sheets, fait par Patrick) : le
    trouver avec le connecteur Google Drive (`title contains 'Performance-on-Search'`, le plus récent) et le lire

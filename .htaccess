@@ -204,7 +204,7 @@ RewriteRule ^(meteofusion|Meteopilote-deply)(/|$) - [F,L]
 # Mesure d'audience maison (mesure.php, stats.php) : les compteurs, la cle du
 # tableau de bord et la bibliotheque commune ne se lisent jamais en direct.
 RewriteRule ^mesure-data(/|$) - [F,L]
-<FilesMatch "^mesure-(config|lib)\.php$">
+<FilesMatch "^mesure-lib\.php$">
   Require all denied
 </FilesMatch>
 <Files "publish-blog.php">

@@ -326,8 +326,8 @@ python3 -I .claude/skills/visibilite-site/scripts/controle_seo.py
 compteurs journaliers dans `mesure-data/AAAA-MM.json` sur le serveur (ni IP, ni navigateur, ni identifiant ;
 purge à 25 mois), dossier hors dépôt et fermé par `.htaccess`. Conditions CNIL d'exemption de consentement
 respectées : ne rien y ajouter (IP, identifiant, empreinte, horodatage fin) sans repasser par la CNIL et la
-politique de confidentialité. Lecture : `stats.php?cle=…` (clé = secret GitHub `STATS_KEY`, écrite dans
-`mesure-config.php` au déploiement ; sans secret, 404). Tests : `php -n editorial/tests/mesure.php`.
+politique de confidentialité. Lecture : `stats.php?cle=…` ; le dépôt ne contient que l'empreinte SHA-256 de la clé
+(`STATS_CLE_SHA256`), jamais la clé, qui vit dans la consigne de la tâche planifiée ; mauvaise clé = 404. Tests : `php -n editorial/tests/mesure.php`.
 
 Le skill `trafic-geo` (`/trafic-geo`, tâche planifiée hebdomadaire) assemble ces compteurs, le contrôle SEO
 et un panel GEO de 15 questions fixes (`references/panel-geo.json`) en un rapport DOCX hors dépôt

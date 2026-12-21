@@ -110,25 +110,6 @@ jobs:
           fi
           echo "config.local.php validé ($(wc -c < config.local.php) octets)"
 
-      # Clé du tableau de bord d'audience (stats.php). Facultative : sans le
-      # secret STATS_KEY, le compteur fonctionne quand même et stats.php répond
-      # 404. mesure-config.php est dans .gitignore, comme config.local.php.
-      - name: Générer mesure-config.php depuis le secret STATS_KEY
-        env:
-          STATS_KEY: ${{ secrets.STATS_KEY }}
-        run: |
-          CLE=$(printf '%s' "$STATS_KEY" | tr -d ' \t\r\n')
-          if [ -z "$CLE" ]; then
-            echo "::notice::Secret STATS_KEY absent : tableau de bord stats.php désactivé (le comptage continue)."
-            exit 0
-          fi
-          if ! printf '%s' "$CLE" | grep -Eq '^[A-Za-z0-9_-]{16,128}$'; then
-            echo "::warning::STATS_KEY ignoré : 16 à 128 caractères parmi lettres, chiffres, - et _."
-            exit 0
-          fi
-          printf "<?php\ndefine('STATS_KEY', '%s');\n" "$CLE" > mesure-config.php
-          php -l mesure-config.php
-
       # Empreinte du déploiement : permet de vérifier ensuite, depuis
       # l'extérieur, quel commit est réellement servi par le serveur.
       - name: Générer version.txt

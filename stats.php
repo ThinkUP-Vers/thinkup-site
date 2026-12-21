@@ -6,8 +6,11 @@
  *   https://think-up.fr/stats.php?cle=CLE&jours=7      autre période (1 à 400 jours)
  *   https://think-up.fr/stats.php?cle=CLE&format=json  données brutes (rapport hebdo)
  *
- * La clé vient du secret GitHub STATS_KEY, écrit dans mesure-config.php au
- * déploiement. Sans clé configurée, ou avec une mauvaise clé : réponse 404.
+ * Seule l'empreinte SHA-256 de la clé est dans le dépôt (STATS_CLE_SHA256) : la
+ * clé elle-même n'y figure jamais. Une clé aléatoire de 32 caractères ne se
+ * retrouve pas à partir de son empreinte. Pour changer de clé : en tirer une
+ * nouvelle, remplacer l'empreinte ci-dessous, et mettre à jour la consigne de la
+ * tâche planifiée du rapport hebdo. Mauvaise clé : réponse 404.
  * Les chiffres sont des compteurs anonymes : aucune donnée personnelle ici.
  */
 
@@ -17,11 +20,9 @@ header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex, nofollow');
 header('Referrer-Policy: no-referrer');
 
-if (is_file(__DIR__ . '/mesure-config.php')) {
-    require __DIR__ . '/mesure-config.php';
-}
-$cle = defined('STATS_KEY') ? (string) STATS_KEY : '';
-if (strlen($cle) < 16 || !hash_equals($cle, (string) ($_GET['cle'] ?? ''))) {
+const STATS_CLE_SHA256 = '5d282d4895a59267860c7ef919b459ed842053707e2f6ff18673b9198aefefc2';
+
+if (!hash_equals(STATS_CLE_SHA256, hash('sha256', (string) ($_GET['cle'] ?? '')))) {
     http_response_code(404);
     exit;
 }
