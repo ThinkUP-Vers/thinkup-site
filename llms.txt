@@ -67,6 +67,7 @@ The expected output of the main offer is a tool in service and a trained team. T
 ## Published blog articles
 
 <!-- PUBLISHED_ARTICLES_START -->
+- [Former 140 000 salariés à l'IA : ce qu'une PME peut en retenir](https://think-up.fr/formation-ia-par-role-pme.html)
 - [Vos outils IA ont changé en décembre : 3 réglages à vérifier](https://think-up.fr/outils-ia-changements-decembre-2026.html)
 - [Votre CODIR sait-il piloter l'IA ? Les 5 décisions qu'il ne peut pas déléguer](https://think-up.fr/codir-piloter-ia-cinq-decisions.html)
 - [Budget IA 2027 : construire une enveloppe défendable](https://think-up.fr/budget-ia-2027.html)
