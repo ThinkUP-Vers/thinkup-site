@@ -236,6 +236,18 @@
       "summary": "Schneider Electric n'a pas formé tout le monde de la même façon. Deux parcours suffisent dans une PME, à condition de ne pas les confondre.",
       "metaDescription": "Schneider Electric n'a pas formé tout le monde de la même façon. Comment transposer ses quatre parcours dans une PME de 50 à 500 personnes.",
       "sourceLinkedIn": "https://www.linkedin.com/feed/update/urn:li:activity:7533799159670218752/"
+    },
+    {
+      "slug": "agents-ia-agir-a-votre-place",
+      "image": "blog-images/article-19.jpg",
+      "scheduled": true,
+      "publishDate": "2026-12-30",
+      "category": "Gouvernance",
+      "icon": "🛂",
+      "readTime": "6 min",
+      "title": "Agents IA : quand l'outil agit à votre place, qui en répond ?",
+      "summary": "Un agent qui agit sous votre identité, un assistant qui cède quand on insiste : avant de déléguer des actions à l'IA, posez vos propres règles.",
+      "metaDescription": "Un agent IA qui agit sous votre identité, un assistant qui cède quand on insiste : les règles à poser avant de confier des actions à l'IA."
     }
   ]
 }
