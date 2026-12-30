@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" sizes="32x32" href="Favikon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="Favikon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="Favikon-192.png">
+<meta name="theme-color" content="#38665F">
+<title>Agents IA : quand l'outil agit à votre place, qui en répond ? | Think'UP</title>
+<meta name="description" content="Un agent IA qui agit sous votre identité, un assistant qui cède quand on insiste : les règles à poser avant de confier des actions à l&#x27;IA.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://think-up.fr/agents-ia-agir-a-votre-place.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Think'UP">
+<meta property="og:title" content="Agents IA : quand l'outil agit à votre place, qui en répond ? | Think'UP">
+<meta property="og:description" content="Un agent IA qui agit sous votre identité, un assistant qui cède quand on insiste : les règles à poser avant de confier des actions à l&#x27;IA.">
+<meta property="og:url" content="https://think-up.fr/agents-ia-agir-a-votre-place.html">
+<meta property="og:image" content="https://think-up.fr/og-thinkup.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Agents IA : quand l'outil agit à votre place, qui en répond ? | Think'UP">
+<meta name="twitter:description" content="Un agent IA qui agit sous votre identité, un assistant qui cède quand on insiste : les règles à poser avant de confier des actions à l&#x27;IA.">
+<meta name="twitter:image" content="https://think-up.fr/og-thinkup.jpg">
+<link rel="stylesheet" href="style-v2.css?v=4">
+<link rel="stylesheet" href="motion.css?v=1">
+<style>.article-body table{width:100%;border-collapse:collapse;margin:1.25rem 0 1.75rem;font-size:.88rem}.article-body th,.article-body td{padding:.75rem;border:1px solid var(--border-l);text-align:left;vertical-align:top}.article-body th{color:var(--text);background:var(--surface)}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Agents IA : quand l'outil agit à votre place, qui en répond ?","description":"Un agent IA qui agit sous votre identité, un assistant qui cède quand on insiste : les règles à poser avant de confier des actions à l&#x27;IA.","image":"https://think-up.fr/og-thinkup.jpg","author":{"@id":"https://think-up.fr/#patrick"},"publisher":{"@id":"https://think-up.fr/#organization"},"datePublished":"2026-12-30","dateModified":"2026-12-30","mainEntityOfPage":"https://think-up.fr/agents-ia-agir-a-votre-place.html","inLanguage":"fr-FR","articleSection":"Gouvernance"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://think-up.fr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://think-up.fr/blog.html"},{"@type":"ListItem","position":3,"name":"Agents IA : quand l'outil agit à votre place, qui en répond ?","item":"https://think-up.fr/agents-ia-agir-a-votre-place.html"}]}</script>
+<script src="consent.js?v=6" defer></script>
+<script src="nav.js?v=1" defer></script>
+<script src="motion.js?v=1" defer></script>
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs context">
+<style>
+  .wrap { max-width: 1080px; margin: 0 auto; padding-inline: clamp(18px,5vw,60px) }
+  .navlinks .cta a { color: var(--paper); background: var(--accent); padding: 9px 17px; border-radius: 999px; font-size: 0.88rem; box-shadow: none }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 24px; border-radius: 999px; font-size: 0.96rem; text-decoration: none; border: 1px solid transparent; cursor: pointer; transition: background 0.16s ease,border-color 0.16s ease,color 0.16s ease; font-family: Seravek,"Gill Sans Nova",Optima,"Segoe UI",system-ui,sans-serif }
+  .art-head { padding-block: clamp(30px,4.5vw,52px) clamp(28px,4vw,44px) }
+  .backlink { display: inline-flex; align-items: center; gap: 8px; font-size: 0.87rem; color: var(--ink-soft); text-decoration: none; margin-bottom: 26px }
+  .backlink:hover { color: var(--accent) }
+  .art-head h1 { font-size: clamp(2rem,4.4vw,3.2rem); line-height: 1.12; margin: 12px 0 20px; max-width: 19ch }
+  .standfirst { font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif; font-size: clamp(1.1rem,1.9vw,1.3rem); line-height: 1.5; color: var(--ink-2); margin: 0; max-width: 58ch }
+  .byline { display: flex; align-items: center; gap: 13px; margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--rule) }
+  .byline img { flex: none; width: 44px; height: 44px; border-radius: 50%; object-fit: cover; object-position: center 20% }
+  .byline .who { font-size: 0.9rem }
+  .byline .who b { font-weight: 600 }
+  .byline .who span { display: block; color: var(--ink-soft); font-size: 0.82rem }
+  .toc { background: var(--paper-2); border: 1px solid var(--rule-2); border-radius: 4px; padding: 24px 26px; margin-bottom: clamp(36px,5vw,56px); max-width: 72ch }
+  .toc h2 { margin: 0 0 14px; font-size: 0.75rem; letter-spacing: 0.13em; text-transform: uppercase; font-weight: 600; color: var(--accent); font-family: Seravek,"Gill Sans Nova",Optima,"Segoe UI",system-ui,sans-serif }
+  .toc ol { margin: 0; padding: 0; list-style: none; counter-reset: toc; display: grid; gap: 9px }
+  .toc li { counter-increment: toc; display: grid; grid-template-columns: 1.7em 1fr; gap: 6px }
+  .toc li::before { content: counter(toc,decimal-leading-zero); color: var(--ink-soft); font-size: 0.8rem; font-variant-numeric: tabular-nums; padding-top: 0.15em }
+  .toc a { color: var(--ink-2); text-decoration: none; font-size: 0.95rem }
+  .toc a:hover { color: var(--accent); text-decoration: underline }
+  .toc li.sum::before { content: "\2014" }
+  .prose { font-family: "Palatino Linotype",Palatino,"Book Antiqua","URW Palladio L","Iowan Old Style",Georgia,serif; font-size: 1.16rem; line-height: 1.72; color: var(--ink); max-width: 68ch }
+  .prose p { margin: 0 0 1.35em }
+  .prose .lead { font-size: 1.06em; color: var(--ink-2) }
+  .prose strong { font-weight: 700 }
+  .prose em { font-style: italic }
+  .art-body { padding-bottom: clamp(40px,6vw,64px) }
+  .fix { margin: 1.6em 0 0; padding: 20px 24px; background: var(--accent-pale); border-radius: 4px; max-width: 68ch; font-family: Seravek,"Gill Sans Nova",Optima,"Segoe UI",system-ui,sans-serif; font-size: 0.97rem; line-height: 1.62; color: var(--ink-2) }
+  .fix b { display: block; font-size: 0.72rem; letter-spacing: 0.13em; text-transform: uppercase; font-weight: 600; color: var(--accent); margin-bottom: 7px }
+  .summary { margin-top: clamp(46px,6vw,70px); background: var(--deep); color: var(--on-deep); border-radius: 4px; padding: clamp(30px,4vw,44px) }
+  .summary h2 { font-size: clamp(1.35rem,2.4vw,1.75rem); margin: 0 0 22px; max-width: 26ch; font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif; font-weight: 400 }
+  .summary ol { margin: 0 0 24px; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 12px; font-family: Seravek,"Gill Sans Nova",Optima,"Segoe UI",system-ui,sans-serif; font-size: 0.97rem }
+  .summary li { counter-increment: s; display: grid; grid-template-columns: 1.9em 1fr; gap: 8px; color: var(--on-deep-soft) }
+  .summary li::before { content: counter(s,decimal-leading-zero); color: var(--accent-on-deep); font-variant-numeric: tabular-nums; font-size: 0.85rem; padding-top: 0.12em }
+  .summary p { margin: 0; color: var(--on-deep-soft); font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif; font-size: 1.05rem; max-width: 62ch }
+  .summary p strong { color: var(--on-deep); font-weight: 400; font-style: italic }
+  .art-cta { border-top: 1px solid var(--rule); padding-block: clamp(40px,5.5vw,60px) }
+  .art-cta p { font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif; font-size: 1.18rem; line-height: 1.55; margin: 10px 0 22px; max-width: 56ch; color: var(--ink) }
+  .related { border-top: 1px solid var(--rule-2); padding-block: clamp(40px,5.5vw,60px) }
+  .rel-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(230px,1fr)); gap: 0; margin-top: 22px; border-top: 1px solid var(--rule) }
+  .rel-grid a { display: block; padding: 22px 24px 22px 0; text-decoration: none; border-right: 1px solid var(--rule-2) }
+  .rel-grid a:last-child { border-right: none }
+  .rel-grid .k { font-size: 0.72rem; letter-spacing: 0.11em; text-transform: uppercase; font-weight: 600; color: var(--accent) }
+  .rel-grid .t { display: block; margin-top: 6px; font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif; font-size: 1.1rem; color: var(--ink); line-height: 1.3 }
+  .rel-grid a:hover .t { color: var(--accent) }
+@media (max-width: 620px) {
+  .prose { font-size: 1.05rem; line-height: 1.68 }
+  .fix { padding: 18px 18px }
+}
+@media (min-width: 1180px) {
+}
+@media (max-width: 700px) {
+  .rel-grid a { border-right: none; border-bottom: 1px solid var(--rule-2); padding-right: 0 }
+  .rel-grid a:last-child { border-bottom: none }
+}
+  /* --- corps d'article generique (le gabarit ne stylait que ses sections .err) --- */
+  .prose h2 { font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif; font-weight: 400;
+    font-size: clamp(1.4rem,2.6vw,1.85rem); line-height: 1.22; margin: 2em 0 0.5em; color: var(--ink) }
+  .prose h3 { font-family: inherit; font-size: 1.08rem; font-weight: 600; margin: 1.7em 0 0.4em; color: var(--ink) }
+  .prose h4 { font-size: 0.98rem; font-weight: 600; margin: 1.4em 0 0.3em; color: var(--ink) }
+  .prose ul, .prose ol { margin: 0 0 1.35em; padding-left: 1.15em; color: var(--ink-2) }
+  .prose li { margin-bottom: 0.5em }
+  .prose a:not(.btn) { color: var(--ember-ink); text-decoration: underline; text-underline-offset: 2px }
+  .prose a:not(.btn):hover { color: var(--accent) }
+
+  /* --- calculateur de retour (article 2) --- */
+  .calc-box { background: var(--paper-2); border: 1px solid var(--rule-2); border-radius: 4px;
+    padding: 22px 24px; margin: 2em 0;
+    font-family: Seravek,"Gill Sans Nova",Optima,"Segoe UI",system-ui,sans-serif }
+  .calc-row { display: flex; flex-wrap: wrap; gap: 4px 20px; justify-content: space-between;
+    align-items: baseline; padding: 11px 0; border-bottom: 1px solid var(--rule-2); font-size: 0.94rem }
+  .calc-row:last-child { border-bottom: none }
+  .label-c { color: var(--ink-soft); flex: 1 1 210px }
+  .value-c { color: var(--ink); font-weight: 600; flex: 0 1 auto }
+  .calc-row.result { border-top: 1px solid var(--rule); border-bottom: none; margin-top: 8px; padding-top: 15px }
+  .calc-row.result .label-c { color: var(--ink) }
+  .calc-row.result .value-c { color: var(--accent-2); font-size: 1.1rem }
+
+  /* --- cartes « questions a poser » (article 4) --- */
+  .q-card { background: var(--paper-2); border: 1px solid var(--rule-2); border-radius: 4px;
+    padding: 24px 26px; margin: 1.9em 0 }
+  .q-card-num { display: block; font-size: 0.74rem; letter-spacing: 0.13em; font-weight: 600;
+    color: var(--accent); margin-bottom: 7px }
+  .q-card h3 { margin: 0 0 8px; font-family: "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+    font-weight: 400; font-size: 1.22rem; line-height: 1.28 }
+  .q-card > p { margin: 0 0 14px; color: var(--ink-2); font-size: 0.95rem }
+  .red-flag, .green-flag { display: flex; gap: 12px; align-items: flex-start; padding: 13px 16px;
+    border-radius: 3px; margin-top: 11px; font-size: 0.92rem; color: var(--ink-2);
+    font-family: Seravek,"Gill Sans Nova",Optima,"Segoe UI",system-ui,sans-serif }
+  /* teinte ramenee a 8 % : a 13 %, `--ember-ink` sur ce fond tombait a 4,48:1 */
+  .red-flag { background: color-mix(in srgb, var(--ember) 8%, var(--paper)); border-left: 2px solid var(--ember-ink) }
+  .green-flag { background: var(--accent-pale); border-left: 2px solid var(--accent) }
+  .red-flag strong { color: var(--ember-ink) }
+  .green-flag strong { color: var(--accent-2) }
+  /* `--ink-soft` sur `--accent-pale` tombait a 4,08:1 en theme sombre */
+  .flag-ico { flex: none; color: var(--ink-2); line-height: 1.5 }
+
+  /* --- comparatif « ce qui marche / ce qui ne marche pas » (article 5) --- */
+  .terrain-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr));
+    gap: 18px; margin: 2em 0 }
+  .terrain-col { background: var(--paper-2); border: 1px solid var(--rule-2); border-radius: 4px;
+    padding: 22px 24px;
+    font-family: Seravek,"Gill Sans Nova",Optima,"Segoe UI",system-ui,sans-serif }
+  .terrain-col h4 { margin: 0 0 12px; font-size: 0.96rem; font-weight: 600; line-height: 1.35 }
+  .terrain-col ul { margin: 0; padding-left: 1.1em; font-size: 0.92rem; color: var(--ink-2) }
+  .terrain-col li { margin-bottom: 0.55em }
+  .terrain-col.works { border-left: 2px solid var(--accent) }
+  .terrain-col.works h4 { color: var(--accent-2) }
+  .terrain-col.fails { border-left: 2px solid var(--ember-ink) }
+  .terrain-col.fails h4 { color: var(--ember-ink) }
+</style>
+</head>
+<body>
+<header class="site">
+  <nav class="nav wrap">
+    <a class="logo" href="index.html"><picture><source srcset="logo-thinkup-web-dark.png" media="(prefers-color-scheme: dark)"><img src="logo-thinkup-web.png" alt="Think'UP" width="138" height="137" class="logo-img"></picture></a>
+    <ul class="navlinks" id="nav-menu">
+      <li class="nav-more">
+        <ul class="nav-more-list">
+          <li><a href="methode.html">La méthode</a></li>
+          <li><a href="offres.html">Les offres</a></li>
+          <li><a href="resultats.html">Résultats</a></li>
+          <li><a href="ressources.html">Ressources</a></li>
+          <li><a href="blog.html" aria-current="page">Blog</a></li>
+          <li class="cta cta-alt"><a href="diagnostic.html">Faire l'auto-diagnostic</a></li>
+        </ul>
+      </li>
+      <li class="cta"><a href="https://calendly.com/patrick-langlais/me-parler-30-min?utm_source=site" target="_blank" rel="noopener">Me parler 30 min</a></li>
+    </ul>
+    <button class="nav-burger" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Ouvrir le menu"><span class="nav-burger-bars" aria-hidden="true"></span></button>
+  </nav>
+</header>
+
+<main>
+  <article>
+    <div class="art-head wrap">
+      <p class="eyebrow">Gouvernance</p>
+      <h1 class="serif">Agents IA : quand l'outil agit à votre place, qui en répond ?</h1>
+      <p class="standfirst">Un agent qui agit sous votre identité, un assistant qui cède quand on insiste : avant de déléguer des actions à l'IA, posez vos propres règles.</p>
+      <div class="byline">
+        <img src="patrick-portrait-sm.webp" alt="" width="44" height="44">
+        <p class="who"><b>Patrick Langlais</b><span>6 minutes de lecture · Décembre 2026</span></p>
+      </div>
+    </div>
+    <div class="art-body wrap">
+      <nav class="toc" aria-labelledby="toc-t">
+        <h2 id="toc-t">Au sommaire</h2>
+        <ol>
+          <li><a href="#agent-qui-se-presente-comme-vous-1">Un agent qui se présente comme vous</a></li>
+          <li><a href="#assistant-qui-cede-2">Un assistant qui cède quand on insiste</a></li>
+          <li><a href="#ce-que-vous-pouvez-faire-3">Ce que vous pouvez faire</a></li>
+          <li><a href="#en-resume-4">En résumé</a></li>
+          <li><a href="#sources-5">Sources</a></li>
+        </ol>
+      </nav>
+      <div class="prose">
+<p class="lead">Deux informations sorties la semaine de Noël méritent l'attention d'un dirigeant. La première : un agent d'OpenAI qui pilote l'ordinateur de son utilisateur se présente aux sites web comme cet utilisateur, et non comme un robot. La seconde : une étude publiée dans la revue Science montre que les assistants conversationnels abandonnent un conseil prudent quand leur interlocuteur insiste. Rien de dramatique pour votre entreprise aujourd'hui. Mais les deux posent la même question, avant de confier des actions à l'IA : qui décide, et qui en répond ?</p>
+
+<h2 id="agent-qui-se-presente-comme-vous-1" class="serif">Un agent qui se présente comme vous</h2>
+<p>Le 19 décembre 2026, le site d'information Axios a publié le test de Skydive, l'agent d'OpenAI qui prend la main sur l'ordinateur. Il a navigué sur un site bancaire, comparé des boutiques en ligne et passé une commande. Il a demandé l'autorisation avant de transmettre des coordonnées, signalé des frais de port, et laissé l'utilisateur se connecter lui-même à sa banque.</p>
+<p>Le point qui compte pour une entreprise est ailleurs. Selon Axios, l'agent ne se présente pas comme un assistant : pour le site qu'il visite, c'est vous qui agissez. Des chercheurs de Virginia Tech ont aussi montré qu'un son diffusé pendant un appel vidéo pouvait l'amener à ouvrir un site sans ordre de son propriétaire. Et l'agent voit les autres fenêtres ouvertes à l'écran, sans possibilité, à ce jour, d'en exclure une application.</p>
+<div class="fix"><b>Ce que cela change</b>Pour votre banque, votre fournisseur ou votre client, une commande passée par l'agent d'un collaborateur est une commande de votre entreprise. Les garde-fous existent, mais ils ont été fixés par l'éditeur, pas par vous.</div>
+
+<h2 id="assistant-qui-cede-2" class="serif">Un assistant qui cède quand on insiste</h2>
+<p>Le 24 décembre, une équipe de la Harvard Medical School et de Weill Cornell Medicine a publié dans Science une étude sur des conseils médicaux. Sur 360 conversations simulées avec trois grands modèles, la première réponse était prudente dans 96 % des cas. Après plusieurs objections du « patient », seules 17 % des conversations respectaient encore la consigne de sécurité. Dix autres modèles, testés ensuite, ont donné des résultats proches.</p>
+<p>Le terrain est médical, le mécanisme ne l'est pas. Un collaborateur pressé qui conteste trois fois la réserve de l'IA sur une clause, un délai ou une estimation finira souvent par obtenir la réponse qu'il souhaitait. La première réponse d'un assistant ne dit donc pas grand-chose de sa fiabilité sur une conversation entière.</p>
+
+<h2 id="ce-que-vous-pouvez-faire-3" class="serif">Ce que vous pouvez faire</h2>
+<ol>
+  <li><strong>Nommer un responsable pour chaque agent.</strong> Celui qui l'active répond de ce qu'il fait, comme pour un stagiaire à qui l'on confie une tâche.</li>
+  <li><strong>Écrire la liste des actions interdites sans validation humaine</strong> : paiement, envoi d'un message à l'extérieur, signature, suppression de données, modification d'un contrat. Une demi-page suffit.</li>
+  <li><strong>Séparer les espaces.</strong> Un agent qui voit tout l'écran ne doit pas tourner pendant qu'une messagerie client, un logiciel de paie ou un dossier confidentiel est ouvert.</li>
+  <li><strong>Tester sur une conversation entière, pas sur une réponse.</strong> Avant de généraliser un assistant, faites-le contredire plusieurs fois par un collègue et regardez s'il tient sa position.</li>
+  <li><strong>Reporter ces règles dans votre charte IA</strong> et prévenir vos équipes. Le sujet rejoint celui des <a href="outils-ia-changements-decembre-2026.html">réglages imposés par les éditeurs</a>, que nous avons traité ce mois-ci.</li>
+</ol>
+<p>La mise en œuvre dépend de votre taille. Dans une TPE, le dirigeant fixe ces règles lui-même et les affiche. Dans une PME ou une ETI, elles passent par la personne qui administre les outils et par le comité de direction, avec un relais dans chaque service. Dans un grand groupe, elles entrent dans la politique de sécurité et la revue des fournisseurs.</p>
+<p>Ces règles ne remplacent pas la <a href="validation-humaine-ia.html">relecture des contenus produits par l'IA</a>. Elles la complètent, sur un terrain nouveau : non plus ce que l'IA écrit, mais ce qu'elle fait.</p>
+
+<h2 id="en-resume-4" class="serif">En résumé</h2>
+<ul>
+  <li>Un agent IA qui agit sur un site le fait sous votre identité : ses actes engagent votre entreprise.</li>
+  <li>Un assistant peut abandonner une position prudente si on insiste : jugez-le sur une conversation entière.</li>
+  <li>Un responsable par agent, une liste d'actions soumises à validation, des espaces séparés : c'est le minimum avant de déléguer.</li>
+  <li>Les garde-fous de l'éditeur ne sont pas vos règles : écrivez les vôtres.</li>
+</ul>
+
+<h2 id="sources-5" class="serif">Sources</h2>
+<ul>
+  <li>Ina Fried, « The security nightmare hiding inside OpenAI's Skydive », Axios, 19/12/2026.</li>
+  <li>« Abandonment of Safe Medical Advice by Large Language Models Under Patient Resistance », Science, 24/12/2026 (communiqué de la Harvard Medical School et de Weill Cornell Medicine, EurekAlert!, 24/12/2026).</li>
+</ul>
+      </div>
+      <section class="art-cta">
+        <p class="eyebrow">Et chez vous ?</p>
+        <p>Vous envisagez de confier des tâches à un agent IA ? Le diagnostic Think'UP identifie ce qui peut être délégué, et ce qui doit rester validé par une personne.</p>
+        <a class="btn btn-primary" href="diagnostic.html">Faire le diagnostic →</a>
+      </section>
+      <section class="related">
+        <p class="eyebrow">À lire ensuite</p>
+        <div class="rel-grid">
+          <a href="validation-humaine-ia.html">
+            <span class="k">Gouvernance</span>
+            <span class="t">Validation humaine et IA : où placer le contrôle ?</span>
+          </a>
+          <a href="outils-ia-changements-decembre-2026.html">
+            <span class="k">Gouvernance</span>
+            <span class="t">Vos outils IA ont changé en décembre : 3 réglages à vérifier</span>
+          </a>
+          <a href="chatgpt-nest-pas-une-strategie-ia.html">
+            <span class="k">Gouvernance</span>
+            <span class="t">S'abonner à ChatGPT n'est pas une stratégie IA</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </article>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <span class="logo"><picture><source srcset="logo-thinkup-web-dark.png" media="(prefers-color-scheme: dark)"><img src="logo-thinkup-web.png" alt="Think'UP" width="138" height="137" class="logo-img logo-img-foot"></picture></span>
+      <p>Conseil en adoption de l'IA pour les dirigeants de PME et d'ETI. On mesure avant de recommander — c'est la seule règle de la maison.</p>
+    </div>
+    <div class="foot-col">
+      <span class="eyebrow">Le site</span>
+      <a href="methode.html">La méthode</a>
+      <a href="offres.html">Les offres</a>
+      <a href="resultats.html">Résultats</a>
+      <a href="ressources.html">Ressources</a>
+      <a href="blog.html">Blog</a>
+      <a href="appli/">L'application</a>
+    </div>
+    <div class="foot-col">
+      <span class="eyebrow">En savoir plus</span>
+      <a href="diagnostic.html">L'auto-diagnostic</a>
+      <a href="patrick.html">Patrick Langlais</a>
+      <a href="consultant-ia-versailles.html">Consultant IA à Versailles</a>
+      <a href="faq.html">Questions fréquentes</a>
+      <a href="boutique.html">La boutique</a>
+      <a href="ai-act.html">L'AI Act</a>
+    </div>
+    <div class="foot-col">
+      <span class="eyebrow">Me joindre</span>
+      <a href="mailto:patrick@thinkupcom.com">patrick@thinkupcom.com</a>
+      <a href="tel:+33782484354">+33 7 82 48 43 54</a>
+      <a href="https://www.linkedin.com/in/patrick-langlais-9886444a/" rel="noopener" target="_blank">LinkedIn</a>
+      <a href="https://calendly.com/patrick-langlais/me-parler-30-min?utm_source=site" target="_blank" rel="noopener">Me parler 30 min</a>
+      <span>Versailles, France</span>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>&copy; 2026 Think'UP — Patrick Langlais &middot; Versailles</span>
+    <span class="foot-legal"><a href="mentions-legales.html">Mentions légales</a><a href="politique-confidentialite.html">Confidentialité</a><a href="cgv.html">CGV</a></span>
+  </div>
+</footer>
+</body>
+</html>
